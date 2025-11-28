@@ -1,0 +1,78 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891717000,
+    "modifiedOn": 1758658404000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Pre-Footer Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-pre-footer-block.png",
+    "content": "<!-- START: Pre-footer -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"pre-footer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"pre-footer-block block\" style=\"margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"pre-footer-block-outlook block-outlook\" width=\"600px\" ><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"pre-footer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#f1f1f1\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n              <div class=\"pre-footer-block block\" style=\"background:#f1f1f1;background-color:#f1f1f1;margin:0px auto;max-width:600px;\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;background-color:#f1f1f1;width:100%;\">\n                  <tbody>\n                    <tr>\n                      <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n                        <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"width:600px;\" ><![endif]-->\n                        <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;\">\n                          <!--[if mso | IE]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td style=\"vertical-align:middle;width:360px;\" ><![endif]-->\n                          <div class=\"mj-column-per-60 mj-outlook-group-fix pre-footer-text\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:60%;\">\n                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                              <tbody>\n                                <tr>\n                                  <td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                                    <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><span style=\"font-size: 18px;font-weight: bold;color:#686868;line-height: 120%\">{replacement~section_text}</span></div>\n                                  </td>\n                                </tr>\n                              </tbody>\n                            </table>\n                          </div>\n                          <!--[if mso | IE]></td><td style=\"vertical-align:middle;width:240px;\" ><![endif]-->\n                          <div class=\"mj-column-per-40 mj-outlook-group-fix pre-footer-socials\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:40%;\">\n                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                              <tbody>\n                                <tr>\n                                  <td align=\"right\" class=\"socials\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                                    <!--[if mso | IE]><table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://www.facebook.com/sharer/sharer.php?u={replacement~facebook_share_link}\" target=\"_blank\">\n                                                      <img alt=\"Facebook Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-facebook.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://twitter.com/intent/tweet?url={replacement~x_share_link}&text={replacement~x_share_text}\" target=\"_blank\">\n                                                      <img alt=\"X Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-x.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://www.linkedin.com/shareArticle?url={replacement~linkedin_share_link}\" target=\"_blank\">\n                                                      <img alt=\"LinkedIn Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-linkedin.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td></tr></table><![endif]-->\n                                  </td>\n                                </tr>\n                              </tbody>\n                            </table>\n                          </div>\n                          <!--[if mso | IE]></td></tr></table><![endif]-->\n                        </div>\n                        <!--[if mso | IE]></td></tr></table><![endif]-->\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Pre-footer -->",
+    "data": {
+      "replacements": {
+        "section_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien."
+            }
+          },
+          "order": 0,
+          "label": "Section Text",
+          "name": "section_text",
+          "section": "Pre-Footer Share"
+        },
+        "facebook_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 1,
+          "label": "Facebook Share Link",
+          "name": "facebook_share_link",
+          "section": "Pre-Footer Share"
+        },
+        "x_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 2,
+          "label": "X Share Link",
+          "name": "x_share_link",
+          "section": "Pre-Footer Share"
+        },
+        "x_share_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Check out the latest from @SPCAINT"
+            }
+          },
+          "order": 3,
+          "label": "X Share Text",
+          "name": "x_share_text",
+          "section": "Pre-Footer Share"
+        },
+        "linkedin_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 4,
+          "label": "LinkedIn Share Link",
+          "name": "linkedin_share_link",
+          "section": "Pre-Footer Share"
+        }
+      }
+    },
+    "exportId": 6891
+  }
+]

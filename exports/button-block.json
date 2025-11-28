@@ -1,0 +1,152 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891351000,
+    "modifiedOn": 1758656157000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-button-block.png",
+    "content": "<!-- START: CTA Button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"cta-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#FFFFFF\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"cta-button-block block\" style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#FFFFFF;background-color:#FFFFFF;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"{replacement~button_alignment}\" class=\"button\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\">\n                          <tbody>\n                            <tr>\n                              <td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:2px solid {replacement~button_background_color};border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\">\n                                <a href=\"{replacement~button_link}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: CTA Button -->",
+    "data": {
+      "replacements": {
+        "button_alignment": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "center"
+            }
+          },
+          "order": 0,
+          "label": "Button Alignment",
+          "name": "button_alignment",
+          "options": [
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "section": "Button"
+        },
+        "button_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~e3140b4b}"
+            }
+          },
+          "order": 1,
+          "label": "Button Link",
+          "name": "button_link",
+          "section": "Button"
+        },
+        "button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Give Now"
+            }
+          },
+          "order": 2,
+          "label": "Button Label",
+          "name": "button_label",
+          "section": "Button"
+        },
+        "button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#E11F28"
+            }
+          },
+          "order": 3,
+          "label": "Button Background Color",
+          "name": "button_background_color",
+          "section": "Button",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 4,
+          "label": "Button Text Color",
+          "name": "button_text_color",
+          "section": "Button",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 6886
+  }
+]

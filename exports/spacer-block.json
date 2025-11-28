@@ -1,0 +1,30 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891491000,
+    "modifiedOn": 1754407229000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Spacer Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spacer-block.png",
+    "content": "<!-- START: Spacer -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"spacer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"spacer-block block\" style=\"margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"background:#ffffff;font-size:0px;word-break:break-word;\">\n                        <div style=\"height:{replacement~spacer_height_(px)}px;line-height:{replacement~spacer_height_(px)}px;\">&#8202;</div>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Spacer -->",
+    "data": {
+      "replacements": {
+        "spacer_height_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "20"
+            }
+          },
+          "order": 0,
+          "label": "Spacer Height (px)",
+          "name": "spacer_height_(px)",
+          "section": "Spacer"
+        }
+      }
+    },
+    "exportId": 6888
+  }
+]

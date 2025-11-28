@@ -1,0 +1,66 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891269000,
+    "modifiedOn": 1754392708000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Logo Header Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-logo-block.png",
+    "content": "<!-- START: Logo Image Block -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"image-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"image-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:30px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" class=\"light-only\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\">\n                                <a href=\"{replacement~image_link}\" target=\"_blank\">\n                                  <img alt=\"Logo\" src=\"{replacement~logo_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"{replacement~image_width_(px)}\" height=\"auto\" />\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                    <!--[if !mso]><!-->\n                    <tr>\n                      <td align=\"center\" class=\"dark-only\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\"><a href=\"{replacement~image_link}\" target=\"_blank\"><img alt=\"Logo\" src=\"{replacement~dark_mode_logo_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"{replacement~image_width_(px)}\" height=\"auto\" /></a></td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr><!--<![endif]-->\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Logo Image Block -->",
+    "data": {
+      "replacements": {
+        "logo_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+            }
+          },
+          "order": 0,
+          "label": "Logo Image",
+          "name": "logo_image",
+          "section": "Logo Header"
+        },
+        "dark_mode_logo_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo-dark.png"
+            }
+          },
+          "order": 1,
+          "label": "Dark Mode Logo Image",
+          "name": "dark_mode_logo_image",
+          "section": "Logo Header"
+        },
+        "image_width_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "250"
+            }
+          },
+          "order": 2,
+          "label": "Image Width (px)",
+          "name": "image_width_(px)",
+          "section": "Logo Header"
+        },
+        "image_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~fab5f598}"
+            }
+          },
+          "order": 3,
+          "label": "Image Link",
+          "name": "image_link",
+          "section": "Logo Header"
+        }
+      }
+    },
+    "exportId": 6883
+  }
+]

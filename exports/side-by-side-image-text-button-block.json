@@ -1,0 +1,538 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891685000,
+    "modifiedOn": 1758656570000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Side-by-Side Image, Text & Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-side-by-side-block.png",
+    "content": "<!-- START: 2 col image, text, button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"two-col-image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"two-col-image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0px 25px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:550px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n\t\t\t\t\t{replacement~show_header?}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"two-col-image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"two-col-image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0 25px 25px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"two-col-column-outlook\" style=\"vertical-align:top;width:275px;\" ><![endif]-->\n              <div class=\"mj-column-per-50 mj-outlook-group-fix two-col-column\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"vertical-align:top;padding-right:12px;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                          <tbody>\n\t\t\t\t\t\t\t{replacement~left_-_show_image?}\n\t\t\t\t\t\t\t{replacement~left_-_show_text?}\n\t\t\t\t\t\t\t{replacement~left_-_show_button?}\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td><td class=\"two-col-column-outlook\" style=\"vertical-align:top;width:275px;\" ><![endif]-->\n              <div class=\"mj-column-per-50 mj-outlook-group-fix two-col-column\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"vertical-align:top;padding-left:12px;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                          <tbody>\n\t\t\t\t\t\t\t{replacement~right_-_show_image?}\n\t\t\t\t\t\t\t{replacement~right_-_show_text?}\n\t\t\t\t\t\t\t{replacement~right_-_show_button?}\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: 2 col image, text, button -->",
+    "data": {
+      "replacements": {
+        "background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#EEEEEE"
+            }
+          },
+          "order": 0,
+          "label": "Background Color",
+          "name": "background_color",
+          "section": "Side-by-Side Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "show_header?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><h2>{replacement~header_text}</h2></div></td></tr>"
+            }
+          },
+          "order": 1,
+          "label": "Show Header?",
+          "name": "show_header?",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><h2>{replacement~header_text}</h2></div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ],
+          "section": "Side-by-Side Image, Text & Button Block"
+        },
+        "header_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Lorem ipsum dolor sit amet consectetur"
+            }
+          },
+          "order": 2,
+          "label": "Header Text",
+          "name": "header_text",
+          "section": "Side-by-Side Image, Text & Button Block"
+        },
+        "left_-_show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~left_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~left_-_image_alt_text}\" src=\"{replacement~left_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 3,
+          "label": "Left - Show Image?",
+          "name": "left_-_show_image?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~left_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~left_-_image_alt_text}\" src=\"{replacement~left_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~left_-_body_text}</div></td></tr>"
+            }
+          },
+          "order": 4,
+          "label": "Left - Show Text?",
+          "name": "left_-_show_text?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~left_-_body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~left_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~left_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~left_-_button_link_url}\" style=\"display:inline-block;background:{replacement~left_-_button_background_color};color:{replacement~left_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~left_-_button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 5,
+          "label": "Left - Show Button?",
+          "name": "left_-_show_button?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~left_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~left_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~left_-_button_link_url}\" style=\"display:inline-block;background:{replacement~left_-_button_background_color};color:{replacement~left_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~left_-_button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~e319902b}"
+            }
+          },
+          "order": 6,
+          "label": "Left - Image Link URL",
+          "name": "left_-_image_link_url",
+          "section": "Left Column"
+        },
+        "left_-_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+            }
+          },
+          "order": 7,
+          "label": "Left - Image",
+          "name": "left_-_image",
+          "section": "Left Column"
+        },
+        "left_-_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 8,
+          "label": "Left - Image Alt Text",
+          "name": "left_-_image_alt_text",
+          "section": "Left Column"
+        },
+        "left_-_body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 9,
+          "label": "Left - Body Text",
+          "name": "left_-_body_text",
+          "section": "Left Column"
+        },
+        "left_-_button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~1cd39dab}"
+            }
+          },
+          "order": 10,
+          "label": "Left - Button Link URL",
+          "name": "left_-_button_link_url",
+          "section": "Left Column"
+        },
+        "left_-_button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read"
+            }
+          },
+          "order": 11,
+          "label": "Left - Button Label",
+          "name": "left_-_button_label",
+          "section": "Left Column"
+        },
+        "left_-_button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 12,
+          "label": "Left - Button Background Color",
+          "name": "left_-_button_background_color",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "left_-_button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 13,
+          "label": "Left - Button Text Color",
+          "name": "left_-_button_text_color",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "right_-_show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~right_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~right_-_image_alt_text}\" src=\"{replacement~right_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 14,
+          "label": "Right - Show Image?",
+          "name": "right_-_show_image?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~right_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~right_-_image_alt_text}\" src=\"{replacement~right_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~right_-_body_text}</div></td></tr>"
+            }
+          },
+          "order": 15,
+          "label": "Right - Show Text?",
+          "name": "right_-_show_text?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~right_-_body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~right_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~right_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~right_-_button_link_url}\" style=\"display:inline-block;background:{replacement~right_-_button_background_color};color:{replacement~right_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~right_-_button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 16,
+          "label": "Right - Show Button?",
+          "name": "right_-_show_button?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~right_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~right_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~right_-_button_link_url}\" style=\"display:inline-block;background:{replacement~right_-_button_background_color};color:{replacement~right_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~right_-_button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~19ad3602}"
+            }
+          },
+          "order": 17,
+          "label": "Right - Image Link URL",
+          "name": "right_-_image_link_url",
+          "section": "Right Column"
+        },
+        "right_-_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+            }
+          },
+          "order": 18,
+          "label": "Right - Image",
+          "name": "right_-_image",
+          "section": "Right Column"
+        },
+        "right_-_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 19,
+          "label": "Right - Image Alt Text",
+          "name": "right_-_image_alt_text",
+          "section": "Right Column"
+        },
+        "right_-_body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 20,
+          "label": "Right - Body Text",
+          "name": "right_-_body_text",
+          "section": "Right Column"
+        },
+        "right_-_button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~264c1e42}"
+            }
+          },
+          "order": 21,
+          "label": "Right - Button Link URL",
+          "name": "right_-_button_link_url",
+          "section": "Right Column"
+        },
+        "right_-_button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read"
+            }
+          },
+          "order": 22,
+          "label": "Right - Button Label",
+          "name": "right_-_button_label",
+          "section": "Right Column"
+        },
+        "right_-_button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 23,
+          "label": "Right - Button Background Color",
+          "name": "right_-_button_background_color",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "right_-_button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 24,
+          "label": "Right - Button Text Color",
+          "name": "right_-_button_text_color",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 6890
+  }
+]

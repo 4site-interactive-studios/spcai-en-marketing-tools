@@ -1,0 +1,102 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891385000,
+    "modifiedOn": 1754392708000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Signature Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-signature-block.png",
+    "content": "<!-- START: Signature card -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"signature-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"signature-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;\">\n                <!--[if mso | IE]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td style=\"vertical-align:middle;width:135px;\" ><![endif]-->\n                <div class=\"mj-column-px-135 mj-outlook-group-fix signature-img\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:22.5%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                    <tbody>\n                      <tr>\n                        <td style=\"vertical-align:middle;padding-left:25px;\">\n                          <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                            <tbody>\n                              <tr>\n                                <td align=\"center\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:110px;\">\n                                          <img alt=\"{replacement~photograph_alt_text}\" src=\"{replacement~photograph_of_person}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"110\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n                            </tbody>\n                          </table>\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n                </div>\n                <!--[if mso | IE]></td><td style=\"vertical-align:middle;width:450px;\" ><![endif]-->\n                <div class=\"mj-column-px-450 mj-outlook-group-fix signature-text\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:75%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                    <tbody>\n                      <tr>\n                        <td style=\"vertical-align:middle;padding-right:25px;padding-left:25px;\">\n                          <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                            <tbody>\n                              <tr class=\"light-only\">\n                                <td align=\"left\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:285px;\">\n                                          <img alt=\"{replacement~signature_image_alt_text}\" src=\"{replacement~signature_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"285\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n\t\t\t\t\t\t\t\t<!--[if !mso]><!-->\n\t\t\t\t\t\t\t    <tr class=\"dark-only\">\n                                <td align=\"left\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:285px;\">\n                                          <img alt=\"{replacement~signature_image_alt_text}\" src=\"{replacement~signature_image_dark_mode}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"285\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n\t\t\t                    <!--<![endif]-->\n                              <tr>\n                                <td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">\n                                    <p><b>{replacement~person's_name}</b>\n                                      <br>{replacement~person's_title}\n                                    </p>\n                                  </div>\n                                </td>\n                              </tr>\n                            </tbody>\n                          </table>\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n                </div>\n                <!--[if mso | IE]></td></tr></table><![endif]-->\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Signature card -->",
+    "data": {
+      "replacements": {
+        "photograph_of_person": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+            }
+          },
+          "order": 0,
+          "label": "Photograph of Person",
+          "name": "photograph_of_person",
+          "section": "Signature Block"
+        },
+        "photograph_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Photograph of person"
+            }
+          },
+          "order": 1,
+          "label": "Photograph Alt Text",
+          "name": "photograph_alt_text",
+          "section": "Signature Block"
+        },
+        "signature_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+            }
+          },
+          "order": 2,
+          "label": "Signature Image",
+          "name": "signature_image",
+          "section": "Signature Block"
+        },
+        "signature_image_dark_mode": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+            }
+          },
+          "order": 3,
+          "label": "Signature Image Dark Mode",
+          "name": "signature_image_dark_mode",
+          "section": "Signature Block"
+        },
+        "signature_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image of signature of person"
+            }
+          },
+          "order": 4,
+          "label": "Signature Image Alt Text",
+          "name": "signature_image_alt_text",
+          "section": "Signature Block"
+        },
+        "person's_name": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Lori Kalef"
+            }
+          },
+          "order": 5,
+          "label": "Person's Name",
+          "name": "person's_name",
+          "section": "Signature Block"
+        },
+        "person's_title": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Director of Programs, SPCA International"
+            }
+          },
+          "order": 6,
+          "label": "Person's Title",
+          "name": "person's_title",
+          "section": "Signature Block"
+        }
+      }
+    },
+    "exportId": 6887
+  }
+]

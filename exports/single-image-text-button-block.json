@@ -1,0 +1,282 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891630000,
+    "modifiedOn": 1758656499000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Single Image, Text & Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-single-image-text-button-block.jpeg",
+    "content": "<!-- START: 1 col image, text, button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0 25px 25px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:550px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n\t\t\t\t\t  {replacement~show_image?}\n\t\t\t\t\t  {replacement~show_text?}\n\t\t\t\t\t  {replacement~show_button?}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: 1 col image, text, button -->",
+    "data": {
+      "replacements": {
+        "show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:550px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~image_link_url}\" target=\"_blank\"><img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"550\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 0,
+          "label": "Show Image?",
+          "name": "show_image?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:550px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~image_link_url}\" target=\"_blank\"><img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"550\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~body_text}</div></td></tr>"
+            }
+          },
+          "order": 1,
+          "label": "Show Text?",
+          "name": "show_text?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 2,
+          "label": "Show Button?",
+          "name": "show_button?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 3,
+          "label": "Background Color",
+          "name": "background_color",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ],
+          "section": "Single Image, Text & Button Block"
+        },
+        "image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~5c30efa1}"
+            }
+          },
+          "order": 4,
+          "label": "Image Link URL",
+          "name": "image_link_url",
+          "section": "Single Image, Text & Button Block"
+        },
+        "image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-single-image-text-button-block.jpeg"
+            }
+          },
+          "order": 5,
+          "label": "Image",
+          "name": "image",
+          "section": "Single Image, Text & Button Block"
+        },
+        "image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 6,
+          "label": "Image Alt Text",
+          "name": "image_alt_text",
+          "section": "Single Image, Text & Button Block"
+        },
+        "body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 7,
+          "label": "Body Text",
+          "name": "body_text",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~994b2450}"
+            }
+          },
+          "order": 8,
+          "label": "Button Link URL",
+          "name": "button_link_url",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read"
+            }
+          },
+          "order": 9,
+          "label": "Button Label",
+          "name": "button_label",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 10,
+          "label": "Button Background Color",
+          "name": "button_background_color",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 11,
+          "label": "Button Text Color",
+          "name": "button_text_color",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 6889
+  }
+]
