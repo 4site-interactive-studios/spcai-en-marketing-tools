@@ -1,0 +1,91 @@
+[
+  {
+    "clientId": 10129,
+    "createdOn": 1753891717000,
+    "modifiedOn": 1758658404000,
+    "ownedBy": 6660,
+    "folderId": 2965,
+    "name": "Headings Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-headings-block.png",
+    "content": "<!-- START: Headings Block -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"headings-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"headings-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:{replacement~padding}px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" class=\"wysiwyg\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:center;\">\n\t\t\t\t\t\t\t{replacement~heading_type}\n                        </div>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Headings Block -->",
+    "data": {
+      "replacements": {
+        "heading_type": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>"
+            }
+          },
+          "order": 0,
+          "label": "Heading Type",
+          "name": "heading_type",
+          "section": "Headings Block",
+          "options": [
+            { "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>", "label": "H1" },
+            { "value": "<h2 style='color:{replacement~text_color};'>{replacement~heading_text}</h2>", "label": "H2" },
+            { "value": "<h3 style='color:{replacement~text_color};'>{replacement~heading_text}</h3>", "label": "H3" },
+            { "value": "<h4 style='color:{replacement~text_color};'>{replacement~heading_text}</h4>", "label": "H4" },
+            { "value": "<h5 style='color:{replacement~text_color};'>{replacement~heading_text}</h5>", "label": "H5" }
+          ]
+        },
+        "heading_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Heading Text"
+            }
+          },
+          "order": 1,
+          "label": "Heading Text",
+          "name": "heading_text",
+          "section": "Headings Block"
+        },
+        "background_color": {
+          "type": "Select",
+          "values": { "default": { "value": "#E11F28" } },
+          "order": 2,
+          "label": "Background Color",
+          "name": "background_color",
+          "section": "Headings Block",
+          "options": [
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
+          ]
+        },
+        "text_color": {
+          "type": "Select",
+          "values": { "default": { "value": "#FFFFFF" } },
+          "order": 3,
+          "label": "Text Color",
+          "name": "text_color",
+          "section": "Headings Block",
+          "options": [
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
+          ]
+        },
+        "padding": {
+          "type": "Text",
+          "values": { "default": { "value": "20" } },
+          "order": 4,
+          "label": "Padding (px)",
+          "name": "padding",
+          "section": "Headings Block"
+        }
+      }
+    },
+    "exportId": 9001
+  }
+]
