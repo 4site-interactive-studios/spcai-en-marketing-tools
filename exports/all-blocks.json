@@ -1,0 +1,2095 @@
+[
+  {
+    "clientId": 2452,
+    "createdOn": 1764366841000,
+    "modifiedOn": 1764368881000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "2 Column - Side by Side - Image and Text",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-2-column-side-by-side.jpeg",
+    "content": "<!-- START: 2 col image and text -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"2-col-image-text-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"2-col-image-text-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:10px 0px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:middle;width:{replacement~image_column_width}px;\" ><![endif]-->\n              <div class=\"mj-column-px-{replacement~image_column_width} mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" style=\"font-size:0px;padding:10px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" {replacement~image_full_width_on_mobile?}>\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\" {replacement~image_full_width_on_mobile?}>\n                                <a href=\"{replacement~image_link_url}\" target=\"_blank\">\n                                  <img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:{replacement~image_height_(px)}px;width:100%;font-size:13px;\" width=\"{replacement~image_width_(px)}\" height=\"{replacement~image_height_(px)}\">\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td><td class=\"\" style=\"vertical-align:middle;width:{replacement~column_width}px;\" ><![endif]-->\n              <div class=\"mj-column-px-{replacement~column_width} mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:0 10px;word-break:break-word;\">\n                        <div style=\"font-family:Tahoma, Verdana, Segoe, sans-serif;font-size:14px;line-height:1.25;text-align:left;color:inherit;\">{replacement~text}</div>\n                      </td>\n                    </tr>\n\t\t\t\t\t\t{replacement~show_button}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n<!-- END: 2 col image and text -->",
+    "data": {
+      "replacements": {
+        "image_column_width": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "300"
+            }
+          },
+          "order": 0,
+          "label": "Column Width",
+          "name": "image_column_width",
+          "options": [
+            {
+              "value": "50",
+              "label": "50px"
+            },
+            {
+              "value": "100",
+              "label": "100px"
+            },
+            {
+              "value": "150",
+              "label": "150px"
+            },
+            {
+              "value": "200",
+              "label": "200px"
+            },
+            {
+              "value": "250",
+              "label": "250px"
+            },
+            {
+              "value": "300",
+              "label": "300px"
+            },
+            {
+              "value": "350",
+              "label": "350px"
+            },
+            {
+              "value": "400",
+              "label": "400px"
+            },
+            {
+              "value": "450",
+              "label": "450px"
+            },
+            {
+              "value": "500",
+              "label": "500px"
+            },
+            {
+              "value": "550",
+              "label": "550px"
+            }
+          ],
+          "section": "Image column"
+        },
+        "image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/Underdog+-+Navajo+Nation+4.jpg"
+            }
+          },
+          "order": 1,
+          "label": "Image",
+          "name": "image",
+          "section": "Image column"
+        },
+        "image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Alt text"
+            }
+          },
+          "order": 2,
+          "label": "Image Alt Text",
+          "name": "image_alt_text",
+          "section": "Image column"
+        },
+        "image_width_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "300"
+            }
+          },
+          "order": 3,
+          "label": "Image Width (px)",
+          "name": "image_width_(px)",
+          "section": "Image column"
+        },
+        "image_height_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "400"
+            }
+          },
+          "order": 4,
+          "label": "Image Height (px)",
+          "name": "image_height_(px)",
+          "section": "Image column"
+        },
+        "image_full_width_on_mobile?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "class=\"mj-full-width-mobile\""
+            }
+          },
+          "order": 5,
+          "label": "Image Full Width On Mobile?",
+          "name": "image_full_width_on_mobile?",
+          "section": "Image column",
+          "options": [
+            {
+              "value": "class=\"mj-full-width-mobile\"",
+              "label": "Yes"
+            },
+            {
+              "value": "class=\"\"",
+              "label": "No"
+            }
+          ]
+        },
+        "image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 6,
+          "label": "Image Link URL",
+          "name": "image_link_url",
+          "section": "Image column"
+        },
+        "column_width": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "300"
+            }
+          },
+          "order": 7,
+          "label": "Column Width",
+          "name": "column_width",
+          "section": "Text Column",
+          "options": [
+            {
+              "value": "50",
+              "label": "50px"
+            },
+            {
+              "value": "100",
+              "label": "100px"
+            },
+            {
+              "value": "150",
+              "label": "150px"
+            },
+            {
+              "value": "200",
+              "label": "200px"
+            },
+            {
+              "value": "250",
+              "label": "250px"
+            },
+            {
+              "value": "300",
+              "label": "300px"
+            },
+            {
+              "value": "350",
+              "label": "350px"
+            },
+            {
+              "value": "400",
+              "label": "400px"
+            },
+            {
+              "value": "450",
+              "label": "450px"
+            },
+            {
+              "value": "500",
+              "label": "500px"
+            },
+            {
+              "value": "550",
+              "label": "550px"
+            }
+          ]
+        },
+        "text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h3>Heading</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor.</p><p><a href=\"{external_url~https://www.spcai.org/~14af6c17}\">Link</a></p>"
+            }
+          },
+          "order": 8,
+          "label": "Text",
+          "name": "text",
+          "section": "Text Column"
+        },
+        "button_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Take Action"
+            }
+          },
+          "order": 9,
+          "label": "Button Text",
+          "name": "button_text",
+          "section": "Text Column"
+        },
+        "button_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#E11F28"
+            }
+          },
+          "order": 10,
+          "label": "Button Color",
+          "name": "button_color",
+          "section": "Text Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_width_(%)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "100"
+            }
+          },
+          "order": 11,
+          "label": "Button Width (%)",
+          "name": "button_width_(%)",
+          "section": "Text Column",
+          "mandatory": true
+        },
+        "button_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 12,
+          "label": "Button Link",
+          "name": "button_link",
+          "section": "Text Column"
+        },
+        "show_button": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" class=\"button\" style=\"font-size:0px;padding:16px 10px 10px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;width:{replacement~button_width_(%)}%\\\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_color}\" role=\"presentation\" style=\"border:none;border-radius:0;cursor:auto;mso-padding-alt:10px 25px;background:{replacement~button_color};\" valign=\"middle\"><a href=\"{replacement~button_link}\" style=\"background: {replacement~button_color}; color: #ffffff; font-family: Tahoma, Verdana, Segoe, sans-serif; font-size: 16px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; padding: 10px 25px; mso-padding-alt: 0px; border-radius: 0; display: block;\" target=\"_blank\">{replacement~button_text}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 13,
+          "label": "Button",
+          "name": "show_button",
+          "section": "Text Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" class=\"button\" style=\"font-size:0px;padding:16px 10px 10px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;width:{replacement~button_width_(%)}%\\\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_color}\" role=\"presentation\" style=\"border:none;border-radius:0;cursor:auto;mso-padding-alt:10px 25px;background:{replacement~button_color};\" valign=\"middle\"><a href=\"{replacement~button_link}\" style=\"background: {replacement~button_color}; color: #ffffff; font-family: Tahoma, Verdana, Segoe, sans-serif; font-size: 16px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; padding: 10px 25px; mso-padding-alt: 0px; border-radius: 0; display: block;\" target=\"_blank\">{replacement~button_text}</a></td></tr></tbody></table></td></tr>",
+              "label": "Primary"
+            },
+            {
+              "value": "<tr><td align=\"center\" class=\"button\" style=\"font-size:0px;padding:16px 10px 10px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;width:{replacement~button_width_(%)}%\\\"><tbody><tr><td align=\"center\" role=\"presentation\" style=\"border:2px solid {replacement~button_color};border-radius:0;cursor:auto;mso-padding-alt:10px 25px;};\" valign=\"middle\"><a href=\"{replacement~button_link}\" style=\"color: {replacement~button_color}; font-family: Tahoma, Verdana, Segoe, sans-serif; font-size: 16px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; padding: 10px 25px; mso-padding-alt: 0px; border-radius: 0; display: block;\" target=\"_blank\">{replacement~button_text}</a></td></tr></tbody></table></td></tr>",
+              "label": "Secondary"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "None"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 12124
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764228417000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-button-block.png",
+    "content": "<!-- START: CTA Button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"cta-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#FFFFFF\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"cta-button-block block\" style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#FFFFFF;background-color:#FFFFFF;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"{replacement~button_alignment}\" class=\"button\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\">\n                          <tbody>\n                            <tr>\n                              <td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:2px solid {replacement~button_background_color};border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\">\n                                <a href=\"{replacement~button_link}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: CTA Button -->",
+    "data": {
+      "replacements": {
+        "button_alignment": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "center"
+            }
+          },
+          "order": 0,
+          "label": "Button Alignment",
+          "name": "button_alignment",
+          "options": [
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "section": "Button"
+        },
+        "button_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 1,
+          "label": "Button Link",
+          "name": "button_link",
+          "section": "Button"
+        },
+        "button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Give Now"
+            }
+          },
+          "order": 2,
+          "label": "Button Label",
+          "name": "button_label",
+          "section": "Button"
+        },
+        "button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#E11F28"
+            }
+          },
+          "order": 3,
+          "label": "Button Background Color",
+          "name": "button_background_color",
+          "section": "Button",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 4,
+          "label": "Button Text Color",
+          "name": "button_text_color",
+          "section": "Button",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 12105
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764228437000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Divider Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/divider-spcai.png",
+    "content": "<!-- START: Divider -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"divider-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"divider-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" style=\"font-size:0px;padding:0 25px;word-break:break-word;\">\n                        <p style=\"border-top:solid 2px {replacement~color};font-size:1px;margin:0px auto;width:100%;\">\n                        </p>\n                        <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-top:solid 2px {replacement~color};font-size:1px;margin:0px auto;width:550px;\" role=\"presentation\" width=\"550px\" ><tr><td style=\"height:0;line-height:0;\"> &nbsp;\n</td></tr></table><![endif]-->\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Divider -->",
+    "data": {
+      "replacements": {
+        "color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#EEEEEE"
+            }
+          },
+          "order": 0,
+          "label": "Color",
+          "name": "color",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ],
+          "section": "Divider"
+        }
+      }
+    },
+    "exportId": 12103
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764276638000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Footer Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-footer-block.png",
+    "content": "<!-- START: Footer -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"footer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#f1f1f1\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"footer-block block\" style=\"background:#f1f1f1;background-color:#f1f1f1;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;background-color:#f1f1f1;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:45px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:540px;\" ><![endif]-->\n              <div class=\"mj-column-px-540 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" class=\"light-only\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:200px;\">\n                                <a href=\"https://www.spcai.org/\" target=\"_blank\">\n                                  <img alt=\"\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"200\" height=\"auto\" />\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                    <!--[if !mso]><!-->\n                    <tr>\n                      <td align=\"center\" class=\"dark-only\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:200px;\"><a href=\"https://www.spcai.org/\" target=\"_blank\"><img alt=\"\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo-dark.png\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"200\" height=\"auto\" /></a></td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr><!--<![endif]-->\n                    <tr>\n                      <td align=\"center\" class=\"wysiwyg\" style=\"font-size:0px;padding:10px 20px 0;word-break:break-word;\">\n                        <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:18px;text-align:center;color:inherit;\">\n                          <p style=\"font-size: 11px; color: #163f58\"> This email was sent to {user_data~Email Address} </p>\n                          <p style=\"font-size: 11px; color: #163f58\"> Questions, comments, concerns or compliments? Call <strong>888-690-SPCA</strong> or <a href=\"https://www.spcai.org/contact\">email us</a>\n                          </p>\n                          <p style=\"font-size: 11px; color: #163f58\">\n                            <a href=\"{unsubscribe_action~60045~353194~https://donate.spcai.org/page/168808/subscriptions/1}\"><strong>Unsubscribe</strong></a><strong> | </strong>\n                            <a href=\"https://www.spcai.org/disclosure-statement\"><strong>State Disclosure Statements</strong></a><strong> | </strong>\n                            <a href=\"https://www.spcai.org/privacy-policy\"><strong>Privacy Policy</strong></a><strong> | </strong>\n                            <a href=\"{view_in_browser_url}\" target=\"_blank\"><strong>View in browser</strong></a>\n                          </p>\n                          <p style=\"font-size: 11px; color: #163f58\"> Copyright © 2025 SPCA International, All rights reserved. </p>\n                          <p style=\"font-size: 11px; color: #163f58\"> SPCA International | 242 W 30th Street, Suite 1503 | New York, NY 10001 </p>\n                        </div>\n                      </td>\n                    </tr>\n\t\t\t\t\t  {replacement~show_sharing_buttons}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Footer -->",
+    "data": {
+      "replacements": {
+        "show_sharing_buttons": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr>                       <td align=\"center\" class=\"socials\" style=\"font-size:0px;padding:10px 25px;padding-top:20px;word-break:break-word;\">                         <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.facebook.com/spcai/\" target=\"_blank\">                                           <img alt=\"Facebook Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-facebook.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.instagram.com/spca_international/\" target=\"_blank\">                                           <img alt=\"Instagram Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-instagram.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://x.com/SPCAINT\" target=\"_blank\">                                           <img alt=\"X Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-x.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.youtube.com/user/SPCAI\" target=\"_blank\">                                           <img alt=\"YouTube Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-youtube.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td></tr></table><![endif]-->                       </td>                     </tr>"
+            }
+          },
+          "order": 0,
+          "label": "Show Social Buttons?",
+          "name": "show_sharing_buttons",
+          "options": [
+            {
+              "value": "<tr>                       <td align=\"center\" class=\"socials\" style=\"font-size:0px;padding:10px 25px;padding-top:20px;word-break:break-word;\">                         <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.facebook.com/spcai/\" target=\"_blank\">                                           <img alt=\"Facebook Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-facebook.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.instagram.com/spca_international/\" target=\"_blank\">                                           <img alt=\"Instagram Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-instagram.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://x.com/SPCAINT\" target=\"_blank\">                                           <img alt=\"X Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-x.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td><td><![endif]-->                         <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">                           <tbody>                             <tr class=\"social-link\">                               <td style=\"padding:0px 6px;vertical-align:middle;\">                                 <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:20px;\">                                   <tbody>                                     <tr>                                       <td style=\"padding:0;font-size:0;height:20px;vertical-align:middle;width:20px;\">                                         <a href=\"https://www.youtube.com/user/SPCAI\" target=\"_blank\">                                           <img alt=\"YouTube Logo\" height=\"20\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-social-youtube.png\" style=\"border-radius:3px;display:block;\" width=\"20\" />                                         </a>                                       </td>                                     </tr>                                   </tbody>                                 </table>                               </td>                             </tr>                           </tbody>                         </table>                         <!--[if mso | IE]></td></tr></table><![endif]-->                       </td>                     </tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ],
+          "section": "Footer"
+        }
+      }
+    },
+    "exportId": 12104
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764281148000,
+    "modifiedOn": 1764344330000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Headings Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-headings-block.png",
+    "content": "<!-- START: Headings Block -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"headings-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"headings-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:{replacement~padding}px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" class=\"wysiwyg\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:center;\">\n\t\t\t\t\t\t\t{replacement~heading_type}\n                        </div>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Headings Block -->",
+    "data": {
+      "replacements": {
+        "heading_type": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>"
+            }
+          },
+          "order": 0,
+          "label": "Heading Type",
+          "name": "heading_type",
+          "section": "Headings Block",
+          "options": [
+            {
+              "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>",
+              "label": "H1"
+            },
+            {
+              "value": "<h2 style='color:{replacement~text_color};'>{replacement~heading_text}</h2>",
+              "label": "H2"
+            },
+            {
+              "value": "<h3 style='color:{replacement~text_color};'>{replacement~heading_text}</h3>",
+              "label": "H3"
+            },
+            {
+              "value": "<h4 style='color:{replacement~text_color};'>{replacement~heading_text}</h4>",
+              "label": "H4"
+            },
+            {
+              "value": "<h5 style='color:{replacement~text_color};'>{replacement~heading_text}</h5>",
+              "label": "H5"
+            }
+          ]
+        },
+        "heading_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Heading Text"
+            }
+          },
+          "order": 1,
+          "label": "Heading Text",
+          "name": "heading_text",
+          "section": "Headings Block"
+        },
+        "background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#E11F28"
+            }
+          },
+          "order": 2,
+          "label": "Background Color",
+          "name": "background_color",
+          "section": "Headings Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 3,
+          "label": "Text Color",
+          "name": "text_color",
+          "section": "Headings Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "padding": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "10"
+            }
+          },
+          "order": 4,
+          "label": "Padding (px)",
+          "name": "padding",
+          "section": "Headings Block"
+        }
+      }
+    },
+    "exportId": 12120
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344583000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Image Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg",
+    "content": "<!-- START: Image -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"image-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"image-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" style=\"font-size:0px;padding:0px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\">\n                                <a href=\"{replacement~image_link}\" target=\"_blank\">\n                                  <img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image_url}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"{replacement~image_width_(px)}\" height=\"auto\" />\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Image -->",
+    "data": {
+      "replacements": {
+        "image_url": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/holiday+gift+list.jpg"
+            }
+          },
+          "order": 0,
+          "label": "Image URL",
+          "name": "image_url",
+          "section": "Image"
+        },
+        "image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Custom image alt text"
+            }
+          },
+          "order": 1,
+          "label": "Image Alt Text",
+          "name": "image_alt_text",
+          "section": "Image"
+        },
+        "image_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Homepage}"
+            }
+          },
+          "order": 2,
+          "label": "Image Link",
+          "name": "image_link",
+          "section": "Image"
+        },
+        "image_width_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "600"
+            }
+          },
+          "order": 3,
+          "label": "Image Width (px)",
+          "name": "image_width_(px)",
+          "section": "Image"
+        }
+      }
+    },
+    "exportId": 12108
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764224013000,
+    "modifiedOn": 1764266543000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Image With Overlay",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-ovelay-block.png",
+    "content": "<!-- START: Image with overlay -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"overlay-image-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><v:rect style=\"width:600px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill color=\"#000000\" origin=\"0, 0\" position=\"0, 0\" src=\"{replacement~image}\" type=\"frame\" size=\"1,1\" aspect=\"atleast\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]-->\n    <div class=\"overlay-image-block block\" style=\"background:url('{replacement~image}') center center / cover no-repeat;background-position:center center;background-repeat:no-repeat;background-size:cover;margin:0px auto;max-width:600px;\">\n      <div style=\"line-height:0;font-size:0;\">\n        <table align=\"center\" background=\"{replacement~image}\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:url('{replacement~image}') center center / cover no-repeat;background-position:center center;background-repeat:no-repeat;background-size:cover;width:100%;\">\n          <tbody>\n            <tr>\n              <td style=\"direction:ltr;font-size:0px;padding:{replacement~vertical_padding_px}px 0px;text-align:center;\">\n                <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"width:600px;\" ><![endif]-->\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;\">\n                  <!--[if mso | IE]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><![endif]-->\n                  <!-- Spacer column - required to be done this way for Outlook -->\n                  <!--[if mso | IE]><td style=\"vertical-align:top;width:25px;\" ><![endif]-->\n                  <div class=\"mj-column-px-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:4.166666666666666%;\">\n                    <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                      <tbody>\n                      </tbody>\n                    </table>\n                  </div>\n                  <!--[if mso | IE]></td><td style=\"vertical-align:top;width:550px;\" ><![endif]-->\n                  <div class=\"mj-column-px-550 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:91.66666666666666%;\">\n                    <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                      <tbody>\n                        <tr>\n                          <td align=\"left\" class=\"wysiwyg overlay\" style=\"font-size:0px;padding:0px 25px 10px;padding-right:0;padding-left:0;word-break:break-word;\">\n                            <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:#ffffff;mso-color-alt: auto;\">\n                              {replacement~text}\n                            </div>\n                          </td>\n                        </tr>\n\t\t\t\t\t\t{replacement~show_button}\n                      </tbody>\n                    </table>\n                  </div>\n                  <!--[if mso | IE]></td><![endif]-->\n                  <!-- Spacer column - required to be done this way for Outlook -->\n                  <!--[if mso | IE]><td style=\"vertical-align:top;width:25px;\" ><![endif]-->\n                  <div class=\"mj-column-px-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:4.166666666666666%;\">\n                    <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                      <tbody>\n                      </tbody>\n                    </table>\n                  </div>\n                  <!--[if mso | IE]></td></tr></table><![endif]-->\n                </div>\n                <!--[if mso | IE]></td></tr></table><![endif]-->\n              </td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n    </div>\n    <!--[if mso | IE]></v:textbox></v:rect></td></tr></table><![endif]-->\n    <!-- END: Image with overlay -->",
+    "data": {
+      "replacements": {
+        "image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/shelter+dog+with+tongue+out.png"
+            }
+          },
+          "order": 0,
+          "label": "Image",
+          "name": "image",
+          "section": "Image With Overlay"
+        },
+        "text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2 style=\"font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><span style=\"color: #ffffff\">Lorem ipsum dolor sit amet consectetur</span></h2><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><span style=\"color: #ffffff\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</span></p>"
+            }
+          },
+          "order": 1,
+          "label": "Text",
+          "name": "text",
+          "section": "Image With Overlay"
+        },
+        "show_button": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:10px 25px 0px;padding-right:0;padding-left:0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 2,
+          "label": "Show Button?",
+          "name": "show_button",
+          "section": "Image With Overlay",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:10px 25px 0px;padding-right:0;padding-left:0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 3,
+          "label": "Button Link URL",
+          "name": "button_link_url",
+          "section": "Image With Overlay"
+        },
+        "button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read"
+            }
+          },
+          "order": 4,
+          "label": "Button Label",
+          "name": "button_label",
+          "section": "Image With Overlay"
+        },
+        "button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#E11F28"
+            }
+          },
+          "order": 5,
+          "label": "Button Background Color",
+          "name": "button_background_color",
+          "section": "Image With Overlay",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 6,
+          "label": "Button Text Color",
+          "name": "button_text_color",
+          "section": "Image With Overlay",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "vertical_padding_px": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "30"
+            }
+          },
+          "order": 7,
+          "label": "Vertical Padding (px)",
+          "name": "vertical_padding_px",
+          "section": "Image With Overlay"
+        }
+      }
+    },
+    "exportId": 12114
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764266737000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Logo Header Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-logo-block.png",
+    "content": "<!-- START: Logo Image Block -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"image-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"image-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:30px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" class=\"light-only\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\">\n                                <a href=\"{replacement~image_link}\" target=\"_blank\">\n                                  <img alt=\"Logo\" src=\"{replacement~logo_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"{replacement~image_width_(px)}\" height=\"auto\" />\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                    <!--[if !mso]><!-->\n                    <tr>\n                      <td align=\"center\" class=\"dark-only\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\"><a href=\"{replacement~image_link}\" target=\"_blank\"><img alt=\"Logo\" src=\"{replacement~dark_mode_logo_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"{replacement~image_width_(px)}\" height=\"auto\" /></a></td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr><!--<![endif]-->\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Logo Image Block -->",
+    "data": {
+      "replacements": {
+        "logo_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+            }
+          },
+          "order": 0,
+          "label": "Logo Image",
+          "name": "logo_image",
+          "section": "Logo Header"
+        },
+        "dark_mode_logo_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo-dark.png"
+            }
+          },
+          "order": 1,
+          "label": "Dark Mode Logo Image",
+          "name": "dark_mode_logo_image",
+          "section": "Logo Header"
+        },
+        "image_width_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "250"
+            }
+          },
+          "order": 2,
+          "label": "Image Width (px)",
+          "name": "image_width_(px)",
+          "section": "Logo Header"
+        },
+        "image_link": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Homepage}"
+            }
+          },
+          "order": 3,
+          "label": "Image Link",
+          "name": "image_link",
+          "section": "Logo Header"
+        }
+      }
+    },
+    "exportId": 12111
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764342817000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Pre-Footer Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-pre-footer-block.png",
+    "content": "<!-- START: Pre-footer -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"pre-footer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"pre-footer-block block\" style=\"margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"pre-footer-block-outlook block-outlook\" width=\"600px\" ><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"pre-footer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#f1f1f1\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n              <div class=\"pre-footer-block block\" style=\"background:#f1f1f1;background-color:#f1f1f1;margin:0px auto;max-width:600px;\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;background-color:#f1f1f1;width:100%;\">\n                  <tbody>\n                    <tr>\n                      <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n                        <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"width:600px;\" ><![endif]-->\n                        <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;\">\n                          <!--[if mso | IE]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td style=\"vertical-align:middle;width:360px;\" ><![endif]-->\n                          <div class=\"mj-column-per-60 mj-outlook-group-fix pre-footer-text\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:60%;\">\n                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                              <tbody>\n                                <tr>\n                                  <td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                                    <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><span style=\"font-size: 18px;font-weight: bold;color:#686868;line-height: 120%\">{replacement~section_text}</span></div>\n                                  </td>\n                                </tr>\n                              </tbody>\n                            </table>\n                          </div>\n                          <!--[if mso | IE]></td><td style=\"vertical-align:middle;width:240px;\" ><![endif]-->\n                          <div class=\"mj-column-per-40 mj-outlook-group-fix pre-footer-socials\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:40%;\">\n                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                              <tbody>\n                                <tr>\n                                  <td align=\"right\" class=\"socials\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\">\n                                    <!--[if mso | IE]><table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://www.facebook.com/sharer/sharer.php?u={replacement~facebook_share_link}\" target=\"_blank\">\n                                                      <img alt=\"Facebook Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-facebook.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://twitter.com/intent/tweet?url={replacement~x_share_link}&text={replacement~x_share_text}\" target=\"_blank\">\n                                                      <img alt=\"X Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-x.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td><td><![endif]-->\n                                    <table align=\"right\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\">\n                                      <tbody>\n                                        <tr class=\"social-link\">\n                                          <td style=\"padding:0px 16px;vertical-align:middle;\">\n                                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#f1f1f1;border-radius:3px;width:30px;\">\n                                              <tbody>\n                                                <tr>\n                                                  <td style=\"padding:0;font-size:0;height:30px;vertical-align:middle;width:30px;\">\n                                                    <a href=\"https://www.linkedin.com/shareArticle?url={replacement~linkedin_share_link}\" target=\"_blank\">\n                                                      <img alt=\"LinkedIn Logo\" height=\"30\" src=\"https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-socialshare-linkedin.png\" style=\"border-radius:3px;display:block;\" width=\"30\" />\n                                                    </a>\n                                                  </td>\n                                                </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                      </tbody>\n                                    </table>\n                                    <!--[if mso | IE]></td></tr></table><![endif]-->\n                                  </td>\n                                </tr>\n                              </tbody>\n                            </table>\n                          </div>\n                          <!--[if mso | IE]></td></tr></table><![endif]-->\n                        </div>\n                        <!--[if mso | IE]></td></tr></table><![endif]-->\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Pre-footer -->",
+    "data": {
+      "replacements": {
+        "section_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien."
+            }
+          },
+          "order": 0,
+          "label": "Section Text",
+          "name": "section_text",
+          "section": "Pre-Footer Share"
+        },
+        "facebook_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 1,
+          "label": "Facebook Share Link",
+          "name": "facebook_share_link",
+          "section": "Pre-Footer Share"
+        },
+        "x_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 2,
+          "label": "X Share Link",
+          "name": "x_share_link",
+          "section": "Pre-Footer Share"
+        },
+        "x_share_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Check out the latest from @SPCAINT"
+            }
+          },
+          "order": 3,
+          "label": "X Share Text",
+          "name": "x_share_text",
+          "section": "Pre-Footer Share"
+        },
+        "linkedin_share_link": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org"
+            }
+          },
+          "order": 4,
+          "label": "LinkedIn Share Link",
+          "name": "linkedin_share_link",
+          "section": "Pre-Footer Share"
+        }
+      }
+    },
+    "exportId": 12112
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764277907000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Side-by-Side Image, Text & Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-side-by-side-block.png",
+    "content": "<!-- START: 2 col image, text, button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"two-col-image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"two-col-image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0px 25px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:550px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n\t\t\t\t\t{replacement~show_header?}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"two-col-image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"two-col-image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0 25px 25px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"two-col-column-outlook\" style=\"vertical-align:top;width:275px;\" ><![endif]-->\n              <div class=\"mj-column-per-50 mj-outlook-group-fix two-col-column\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"vertical-align:top;padding-right:12px;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                          <tbody>\n\t\t\t\t\t\t\t{replacement~left_-_show_image?}\n\t\t\t\t\t\t\t{replacement~left_-_show_text?}\n\t\t\t\t\t\t\t{replacement~left_-_show_button?}\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td><td class=\"two-col-column-outlook\" style=\"vertical-align:top;width:275px;\" ><![endif]-->\n              <div class=\"mj-column-per-50 mj-outlook-group-fix two-col-column\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"vertical-align:top;padding-left:12px;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                          <tbody>\n\t\t\t\t\t\t\t{replacement~right_-_show_image?}\n\t\t\t\t\t\t\t{replacement~right_-_show_text?}\n\t\t\t\t\t\t\t{replacement~right_-_show_button?}\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: 2 col image, text, button -->",
+    "data": {
+      "replacements": {
+        "background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#EEEEEE"
+            }
+          },
+          "order": 0,
+          "label": "Background Color",
+          "name": "background_color",
+          "section": "Side-by-Side Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "show_header?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><h2>{replacement~header_text}</h2></div></td></tr>"
+            }
+          },
+          "order": 1,
+          "label": "Show Header?",
+          "name": "show_header?",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><h2>{replacement~header_text}</h2></div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ],
+          "section": "Side-by-Side Image, Text & Button Block"
+        },
+        "header_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Lorem ipsum dolor sit amet consectetur"
+            }
+          },
+          "order": 2,
+          "label": "Header Text",
+          "name": "header_text",
+          "section": "Side-by-Side Image, Text & Button Block"
+        },
+        "left_-_show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~left_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~left_-_image_alt_text}\" src=\"{replacement~left_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 3,
+          "label": "Left - Show Image?",
+          "name": "left_-_show_image?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~left_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~left_-_image_alt_text}\" src=\"{replacement~left_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~left_-_body_text}</div></td></tr>"
+            }
+          },
+          "order": 4,
+          "label": "Left - Show Text?",
+          "name": "left_-_show_text?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~left_-_body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~left_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~left_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~left_-_button_link_url}\" style=\"display:inline-block;background:{replacement~left_-_button_background_color};color:{replacement~left_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~left_-_button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 5,
+          "label": "Left - Show Button?",
+          "name": "left_-_show_button?",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~left_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~left_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~left_-_button_link_url}\" style=\"display:inline-block;background:{replacement~left_-_button_background_color};color:{replacement~left_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~left_-_button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "left_-_image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 6,
+          "label": "Left - Image Link URL",
+          "name": "left_-_image_link_url",
+          "section": "Left Column"
+        },
+        "left_-_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/2021.10+eNews+Images.jpg"
+            }
+          },
+          "order": 7,
+          "label": "Left - Image",
+          "name": "left_-_image",
+          "section": "Left Column"
+        },
+        "left_-_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 8,
+          "label": "Left - Image Alt Text",
+          "name": "left_-_image_alt_text",
+          "section": "Left Column"
+        },
+        "left_-_body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 9,
+          "label": "Left - Body Text",
+          "name": "left_-_body_text",
+          "section": "Left Column"
+        },
+        "left_-_button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 10,
+          "label": "Left - Button Link URL",
+          "name": "left_-_button_link_url",
+          "section": "Left Column"
+        },
+        "left_-_button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Watch Video"
+            }
+          },
+          "order": 11,
+          "label": "Left - Button Label",
+          "name": "left_-_button_label",
+          "section": "Left Column"
+        },
+        "left_-_button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 12,
+          "label": "Left - Button Background Color",
+          "name": "left_-_button_background_color",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "left_-_button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 13,
+          "label": "Left - Button Text Color",
+          "name": "left_-_button_text_color",
+          "section": "Left Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "right_-_show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~right_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~right_-_image_alt_text}\" src=\"{replacement~right_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 14,
+          "label": "Right - Show Image?",
+          "name": "right_-_show_image?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~right_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~right_-_image_alt_text}\" src=\"{replacement~right_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~right_-_body_text}</div></td></tr>"
+            }
+          },
+          "order": 15,
+          "label": "Right - Show Text?",
+          "name": "right_-_show_text?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~right_-_body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~right_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~right_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~right_-_button_link_url}\" style=\"display:inline-block;background:{replacement~right_-_button_background_color};color:{replacement~right_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~right_-_button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 16,
+          "label": "Right - Show Button?",
+          "name": "right_-_show_button?",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~right_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~right_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~right_-_button_link_url}\" style=\"display:inline-block;background:{replacement~right_-_button_background_color};color:{replacement~right_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~right_-_button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "right_-_image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 17,
+          "label": "Right - Image Link URL",
+          "name": "right_-_image_link_url",
+          "section": "Right Column"
+        },
+        "right_-_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/merch+spcai.jpg"
+            }
+          },
+          "order": 18,
+          "label": "Right - Image",
+          "name": "right_-_image",
+          "section": "Right Column"
+        },
+        "right_-_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 19,
+          "label": "Right - Image Alt Text",
+          "name": "right_-_image_alt_text",
+          "section": "Right Column"
+        },
+        "right_-_body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 20,
+          "label": "Right - Body Text",
+          "name": "right_-_body_text",
+          "section": "Right Column"
+        },
+        "right_-_button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 21,
+          "label": "Right - Button Link URL",
+          "name": "right_-_button_link_url",
+          "section": "Right Column"
+        },
+        "right_-_button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read"
+            }
+          },
+          "order": 22,
+          "label": "Right - Button Label",
+          "name": "right_-_button_label",
+          "section": "Right Column"
+        },
+        "right_-_button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 23,
+          "label": "Right - Button Background Color",
+          "name": "right_-_button_background_color",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "right_-_button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 24,
+          "label": "Right - Button Text Color",
+          "name": "right_-_button_text_color",
+          "section": "Right Column",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 12113
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764278362000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Signature Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-signature-block.png",
+    "content": "<!-- START: Signature card -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"signature-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"signature-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;\">\n                <!--[if mso | IE]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td style=\"vertical-align:middle;width:135px;\" ><![endif]-->\n                <div class=\"mj-column-px-135 mj-outlook-group-fix signature-img\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:22.5%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                    <tbody>\n                      <tr>\n                        <td style=\"vertical-align:middle;padding-left:25px;\">\n                          <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                            <tbody>\n                              <tr>\n                                <td align=\"center\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:110px;\">\n                                          <img alt=\"{replacement~photograph_alt_text}\" src=\"{replacement~photograph_of_person}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"110\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n                            </tbody>\n                          </table>\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n                </div>\n                <!--[if mso | IE]></td><td style=\"vertical-align:middle;width:450px;\" ><![endif]-->\n                <div class=\"mj-column-px-450 mj-outlook-group-fix signature-text\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:75%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n                    <tbody>\n                      <tr>\n                        <td style=\"vertical-align:middle;padding-right:25px;padding-left:25px;\">\n                          <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n                            <tbody>\n                              <tr class=\"light-only\">\n                                <td align=\"left\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:285px;\">\n                                          <img alt=\"{replacement~signature_image_alt_text}\" src=\"{replacement~signature_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"285\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n\t\t\t\t\t\t\t\t<!--[if !mso]><!-->\n\t\t\t\t\t\t\t    <tr class=\"dark-only\">\n                                <td align=\"left\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\">\n                                    <tbody>\n                                      <tr>\n                                        <td style=\"width:285px;\">\n                                          <img alt=\"{replacement~signature_image_alt_text}\" src=\"{replacement~signature_image_dark_mode}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"285\" height=\"auto\" />\n                                        </td>\n                                      </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n\t\t\t                    <!--<![endif]-->\n                              <tr>\n                                <td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:0;word-break:break-word;\">\n                                  <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">\n                                    <p><b>{replacement~person's_name}</b>\n                                      <br>{replacement~person's_title}\n                                    </p>\n                                  </div>\n                                </td>\n                              </tr>\n                            </tbody>\n                          </table>\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n                </div>\n                <!--[if mso | IE]></td></tr></table><![endif]-->\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Signature card -->",
+    "data": {
+      "replacements": {
+        "photograph_of_person": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://www.spcai.org/wp-content/uploads/2019/06/A_ABBOT.png"
+            }
+          },
+          "order": 0,
+          "label": "Photograph of Person",
+          "name": "photograph_of_person",
+          "section": "Signature Block"
+        },
+        "photograph_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Photograph of person"
+            }
+          },
+          "order": 1,
+          "label": "Photograph Alt Text",
+          "name": "photograph_alt_text",
+          "section": "Signature Block"
+        },
+        "signature_image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/AA+Signature.png"
+            }
+          },
+          "order": 2,
+          "label": "Signature Image",
+          "name": "signature_image",
+          "section": "Signature Block"
+        },
+        "signature_image_dark_mode": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/AA+Signature.png"
+            }
+          },
+          "order": 3,
+          "label": "Signature Image Dark Mode",
+          "name": "signature_image_dark_mode",
+          "section": "Signature Block"
+        },
+        "signature_image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image of signature of person"
+            }
+          },
+          "order": 4,
+          "label": "Signature Image Alt Text",
+          "name": "signature_image_alt_text",
+          "section": "Signature Block"
+        },
+        "person's_name": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Anne Abbot"
+            }
+          },
+          "order": 5,
+          "label": "Person's Name",
+          "name": "person's_name",
+          "section": "Signature Block"
+        },
+        "person's_title": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Director of Development, SPCA International"
+            }
+          },
+          "order": 6,
+          "label": "Person's Title",
+          "name": "person's_title",
+          "section": "Signature Block"
+        }
+      }
+    },
+    "exportId": 12110
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764278968000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Single Image, Text & Button Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-single-image-text-button-block.jpeg",
+    "content": "<!-- START: 1 col image, text, button -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"image-text-button-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"{replacement~background_color}\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"image-text-button-block block\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:{replacement~background_color};background-color:{replacement~background_color};width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0 25px 25px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:550px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n\t\t\t\t\t  {replacement~show_image?}\n\t\t\t\t\t  {replacement~show_text?}\n\t\t\t\t\t  {replacement~show_button?}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: 1 col image, text, button -->",
+    "data": {
+      "replacements": {
+        "show_image?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:550px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~image_link_url}\" target=\"_blank\"><img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"550\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 0,
+          "label": "Show Image?",
+          "name": "show_image?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:550px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~image_link_url}\" target=\"_blank\"><img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"550\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "show_text?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~body_text}</div></td></tr>"
+            }
+          },
+          "order": 1,
+          "label": "Show Text?",
+          "name": "show_text?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~body_text}</div></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "show_button?": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>"
+            }
+          },
+          "order": 2,
+          "label": "Show Button?",
+          "name": "show_button?",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>",
+              "label": "Yes"
+            },
+            {
+              "value": "<tr><td></td></tr>",
+              "label": "No"
+            }
+          ]
+        },
+        "background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 3,
+          "label": "Background Color",
+          "name": "background_color",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ],
+          "section": "Single Image, Text & Button Block"
+        },
+        "image_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 4,
+          "label": "Image Link URL",
+          "name": "image_link_url",
+          "section": "Single Image, Text & Button Block"
+        },
+        "image": {
+          "type": "ImageURL",
+          "values": {
+            "default": {
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-example.png"
+            }
+          },
+          "order": 5,
+          "label": "Image",
+          "name": "image",
+          "section": "Single Image, Text & Button Block"
+        },
+        "image_alt_text": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Image Alt Text"
+            }
+          },
+          "order": 6,
+          "label": "Image Alt Text",
+          "name": "image_alt_text",
+          "section": "Single Image, Text & Button Block"
+        },
+        "body_text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<h2>Lorem ipsum dolor sit amet consectetur</h2><p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>"
+            }
+          },
+          "order": 7,
+          "label": "Body Text",
+          "name": "body_text",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_link_url": {
+          "type": "Link",
+          "values": {
+            "default": {
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
+            }
+          },
+          "order": 8,
+          "label": "Button Link URL",
+          "name": "button_link_url",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_label": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "Read More"
+            }
+          },
+          "order": 9,
+          "label": "Button Label",
+          "name": "button_label",
+          "section": "Single Image, Text & Button Block"
+        },
+        "button_background_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#163F58"
+            }
+          },
+          "order": 10,
+          "label": "Button Background Color",
+          "name": "button_background_color",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        },
+        "button_text_color": {
+          "type": "Select",
+          "values": {
+            "default": {
+              "value": "#FFFFFF"
+            }
+          },
+          "order": 11,
+          "label": "Button Text Color",
+          "name": "button_text_color",
+          "section": "Single Image, Text & Button Block",
+          "options": [
+            {
+              "value": "#163F58",
+              "label": "Navy"
+            },
+            {
+              "value": "#E11F28",
+              "label": "Logo Red"
+            },
+            {
+              "value": "#EE3124",
+              "label": "Alt Red"
+            },
+            {
+              "value": "#5C5D5F",
+              "label": "Dark Grey"
+            },
+            {
+              "value": "#000000",
+              "label": "Black"
+            },
+            {
+              "value": "#FFFFFF",
+              "label": "White"
+            },
+            {
+              "value": "transparent",
+              "label": "Transparent"
+            }
+          ]
+        }
+      }
+    },
+    "exportId": 12107
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344821000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Spacer Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spacer-block.png",
+    "content": "<!-- START: Spacer -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"spacer-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"spacer-block block\" style=\"margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td style=\"background:#ffffff;font-size:0px;word-break:break-word;\">\n                        <div style=\"height:{replacement~spacer_height_(px)}px;line-height:{replacement~spacer_height_(px)}px;\">&#8202;</div>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: Spacer -->",
+    "data": {
+      "replacements": {
+        "spacer_height_(px)": {
+          "type": "Text",
+          "values": {
+            "default": {
+              "value": "20"
+            }
+          },
+          "order": 0,
+          "label": "Spacer Height (px)",
+          "name": "spacer_height_(px)",
+          "section": "Spacer"
+        }
+      }
+    },
+    "exportId": 12109
+  },
+  {
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344745000,
+    "ownedBy": 27076,
+    "folderId": 4732,
+    "name": "Text Block",
+    "type": "CUSTOM",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-text-block.png",
+    "content": "<!-- START: WYSIWYG (Text content) -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"text-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"text-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:top;width:600px;\" ><![endif]-->\n              <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:0 25px;word-break:break-word;\">\n                        <div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">\n\t\t\t\t\t\t\t{replacement~text}\n                        </div>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n    <!-- END: WYSIWYG (Text content) -->",
+    "data": {
+      "replacements": {
+        "text": {
+          "type": "RTE",
+          "values": {
+            "default": {
+              "value": "<p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p><p><a href=\"{external_url~https://www.spcai.org/~016ac3a8}\"><strong>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</strong></a></p>"
+            }
+          },
+          "order": 0,
+          "label": "Text",
+          "name": "text",
+          "section": "Text"
+        }
+      }
+    },
+    "exportId": 12106
+  }
+]

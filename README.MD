@@ -37,6 +37,10 @@ npm install
     npm run watch
     ```
 4.  **Update Blocks:** If you modify the structure of a block, ensure you update the corresponding JSON file in `exports/`.
+5.  **Combine Blocks:** To combine all block JSON files into a single `exports/all-blocks.json` file:
+    ```bash
+    npm run make-blocks
+    ```
 
 ## Available Blocks
 
