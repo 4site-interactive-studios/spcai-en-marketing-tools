@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891630000,
-    "modifiedOn": 1758656499000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764278968000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Single Image, Text & Button Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-single-image-text-button-block.jpeg",
@@ -27,10 +27,7 @@
               "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:550px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~image_link_url}\" target=\"_blank\"><img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"550\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "show_text?": {
@@ -49,10 +46,7 @@
               "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~body_text}</div></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "show_button?": {
@@ -71,51 +65,23 @@
               "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~button_background_color};\" valign=\"middle\"><a href=\"{replacement~button_link_url}\" style=\"display:inline-block;background:{replacement~button_background_color};color:{replacement~button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~button_label}</a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#FFFFFF"
-            }
-          },
+          "values": { "default": { "value": "#FFFFFF" } },
           "order": 3,
           "label": "Background Color",
           "name": "background_color",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ],
           "section": "Single Image, Text & Button Block"
         },
@@ -123,7 +89,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~5c30efa1}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 4,
@@ -135,7 +101,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-single-image-text-button-block.jpeg"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-example.png"
             }
           },
           "order": 5,
@@ -145,11 +111,7 @@
         },
         "image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Image Alt Text"
-            }
-          },
+          "values": { "default": { "value": "Image Alt Text" } },
           "order": 6,
           "label": "Image Alt Text",
           "name": "image_alt_text",
@@ -171,7 +133,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~994b2450}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 8,
@@ -181,11 +143,7 @@
         },
         "button_label": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Read"
-            }
-          },
+          "values": { "default": { "value": "Read More" } },
           "order": 9,
           "label": "Button Label",
           "name": "button_label",
@@ -193,90 +151,40 @@
         },
         "button_background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#163F58"
-            }
-          },
+          "values": { "default": { "value": "#163F58" } },
           "order": 10,
           "label": "Button Background Color",
           "name": "button_background_color",
           "section": "Single Image, Text & Button Block",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "button_text_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#FFFFFF"
-            }
-          },
+          "values": { "default": { "value": "#FFFFFF" } },
           "order": 11,
           "label": "Button Text Color",
           "name": "button_text_color",
           "section": "Single Image, Text & Button Block",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         }
       }
     },
-    "exportId": 6889
+    "exportId": 12107
   }
 ]

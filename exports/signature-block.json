@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891385000,
-    "modifiedOn": 1754392708000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764278362000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Signature Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-signature-block.png",
@@ -15,7 +15,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+              "value": "https://www.spcai.org/wp-content/uploads/2019/06/A_ABBOT.png"
             }
           },
           "order": 0,
@@ -25,11 +25,7 @@
         },
         "photograph_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Photograph of person"
-            }
-          },
+          "values": { "default": { "value": "Photograph of person" } },
           "order": 1,
           "label": "Photograph Alt Text",
           "name": "photograph_alt_text",
@@ -39,7 +35,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/AA+Signature.png"
             }
           },
           "order": 2,
@@ -51,7 +47,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spcai-logo.png"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/AA+Signature.png"
             }
           },
           "order": 3,
@@ -61,11 +57,7 @@
         },
         "signature_image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Image of signature of person"
-            }
-          },
+          "values": { "default": { "value": "Image of signature of person" } },
           "order": 4,
           "label": "Signature Image Alt Text",
           "name": "signature_image_alt_text",
@@ -73,11 +65,7 @@
         },
         "person's_name": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Lori Kalef"
-            }
-          },
+          "values": { "default": { "value": "Anne Abbot" } },
           "order": 5,
           "label": "Person's Name",
           "name": "person's_name",
@@ -87,7 +75,7 @@
           "type": "Text",
           "values": {
             "default": {
-              "value": "Director of Programs, SPCA International"
+              "value": "Director of Development, SPCA International"
             }
           },
           "order": 6,
@@ -97,6 +85,6 @@
         }
       }
     },
-    "exportId": 6887
+    "exportId": 12110
   }
 ]

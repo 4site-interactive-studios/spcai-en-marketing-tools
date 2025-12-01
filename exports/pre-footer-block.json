@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891717000,
-    "modifiedOn": 1758658404000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764342817000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Pre-Footer Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-pre-footer-block.png",
@@ -25,11 +25,7 @@
         },
         "facebook_share_link": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "https://www.spcai.org"
-            }
-          },
+          "values": { "default": { "value": "https://www.spcai.org" } },
           "order": 1,
           "label": "Facebook Share Link",
           "name": "facebook_share_link",
@@ -37,11 +33,7 @@
         },
         "x_share_link": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "https://www.spcai.org"
-            }
-          },
+          "values": { "default": { "value": "https://www.spcai.org" } },
           "order": 2,
           "label": "X Share Link",
           "name": "x_share_link",
@@ -50,9 +42,7 @@
         "x_share_text": {
           "type": "Text",
           "values": {
-            "default": {
-              "value": "Check out the latest from @SPCAINT"
-            }
+            "default": { "value": "Check out the latest from @SPCAINT" }
           },
           "order": 3,
           "label": "X Share Text",
@@ -61,11 +51,7 @@
         },
         "linkedin_share_link": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "https://www.spcai.org"
-            }
-          },
+          "values": { "default": { "value": "https://www.spcai.org" } },
           "order": 4,
           "label": "LinkedIn Share Link",
           "name": "linkedin_share_link",
@@ -73,6 +59,6 @@
         }
       }
     },
-    "exportId": 6891
+    "exportId": 12112
   }
 ]

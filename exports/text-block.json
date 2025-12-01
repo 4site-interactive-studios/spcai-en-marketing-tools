@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891329000,
-    "modifiedOn": 1758656629000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344745000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Text Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-text-block.png",
@@ -25,6 +25,6 @@
         }
       }
     },
-    "exportId": 6885
+    "exportId": 12106
   }
 ]

@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891685000,
-    "modifiedOn": 1758656570000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764277907000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Side-by-Side Image, Text & Button Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-side-by-side-block.png",
@@ -13,44 +13,19 @@
       "replacements": {
         "background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#EEEEEE"
-            }
-          },
+          "values": { "default": { "value": "#EEEEEE" } },
           "order": 0,
           "label": "Background Color",
           "name": "background_color",
           "section": "Side-by-Side Image, Text & Button Block",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "show_header?": {
@@ -68,19 +43,14 @@
               "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\"><h2>{replacement~header_text}</h2></div></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ],
           "section": "Side-by-Side Image, Text & Button Block"
         },
         "header_text": {
           "type": "Text",
           "values": {
-            "default": {
-              "value": "Lorem ipsum dolor sit amet consectetur"
-            }
+            "default": { "value": "Lorem ipsum dolor sit amet consectetur" }
           },
           "order": 2,
           "label": "Header Text",
@@ -103,10 +73,7 @@
               "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~left_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~left_-_image_alt_text}\" src=\"{replacement~left_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "left_-_show_text?": {
@@ -125,10 +92,7 @@
               "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~left_-_body_text}</div></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "left_-_show_button?": {
@@ -147,17 +111,14 @@
               "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~left_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~left_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~left_-_button_link_url}\" style=\"display:inline-block;background:{replacement~left_-_button_background_color};color:{replacement~left_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~left_-_button_label}</a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "left_-_image_link_url": {
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~e319902b}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 6,
@@ -169,7 +130,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/2021.10+eNews+Images.jpg"
             }
           },
           "order": 7,
@@ -179,11 +140,7 @@
         },
         "left_-_image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Image Alt Text"
-            }
-          },
+          "values": { "default": { "value": "Image Alt Text" } },
           "order": 8,
           "label": "Left - Image Alt Text",
           "name": "left_-_image_alt_text",
@@ -205,7 +162,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~1cd39dab}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 10,
@@ -215,11 +172,7 @@
         },
         "left_-_button_label": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Read"
-            }
-          },
+          "values": { "default": { "value": "Watch Video" } },
           "order": 11,
           "label": "Left - Button Label",
           "name": "left_-_button_label",
@@ -227,86 +180,36 @@
         },
         "left_-_button_background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#163F58"
-            }
-          },
+          "values": { "default": { "value": "#163F58" } },
           "order": 12,
           "label": "Left - Button Background Color",
           "name": "left_-_button_background_color",
           "section": "Left Column",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "left_-_button_text_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#FFFFFF"
-            }
-          },
+          "values": { "default": { "value": "#FFFFFF" } },
           "order": 13,
           "label": "Left - Button Text Color",
           "name": "left_-_button_text_color",
           "section": "Left Column",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "right_-_show_image?": {
@@ -325,10 +228,7 @@
               "value": "<tr><td align=\"center\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" class=\"mj-full-width-mobile\"><tbody><tr><td style=\"width:263px;\" class=\"mj-full-width-mobile\"><a href=\"{replacement~right_-_image_link_url}\" target=\"_blank\"><img alt=\"{replacement~right_-_image_alt_text}\" src=\"{replacement~right_-_image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:16px;\" width=\"263\" height=\"auto\" /></a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "right_-_show_text?": {
@@ -347,10 +247,7 @@
               "value": "<tr><td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><div style=\"font-family:Arial, sans-serif;font-size:16px;line-height:1;text-align:left;color:inherit;\">{replacement~right_-_body_text}</div></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "right_-_show_button?": {
@@ -369,17 +266,14 @@
               "value": "<tr><td align=\"left\" class=\"button\" style=\"font-size:0px;padding:25px 0 0;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tbody><tr><td align=\"center\" bgcolor=\"{replacement~right_-_button_background_color}\" role=\"presentation\" style=\"border:none;border-radius:0px;cursor:auto;mso-padding-alt:20px 20px;background:{replacement~right_-_button_background_color};\" valign=\"middle\"><a href=\"{replacement~right_-_button_link_url}\" style=\"display:inline-block;background:{replacement~right_-_button_background_color};color:{replacement~right_-_button_text_color};font-family:Arial, sans-serif;font-size:20px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:20px 20px;mso-padding-alt:0px;border-radius:0px;\" target=\"_blank\">{replacement~right_-_button_label}</a></td></tr></tbody></table></td></tr>",
               "label": "Yes"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "No"
-            }
+            { "value": "<tr><td></td></tr>", "label": "No" }
           ]
         },
         "right_-_image_link_url": {
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~19ad3602}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 17,
@@ -391,7 +285,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/merch+spcai.jpg"
             }
           },
           "order": 18,
@@ -401,11 +295,7 @@
         },
         "right_-_image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Image Alt Text"
-            }
-          },
+          "values": { "default": { "value": "Image Alt Text" } },
           "order": 19,
           "label": "Right - Image Alt Text",
           "name": "right_-_image_alt_text",
@@ -427,7 +317,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~264c1e42}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 21,
@@ -437,11 +327,7 @@
         },
         "right_-_button_label": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Read"
-            }
-          },
+          "values": { "default": { "value": "Read" } },
           "order": 22,
           "label": "Right - Button Label",
           "name": "right_-_button_label",
@@ -449,90 +335,40 @@
         },
         "right_-_button_background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#163F58"
-            }
-          },
+          "values": { "default": { "value": "#163F58" } },
           "order": 23,
           "label": "Right - Button Background Color",
           "name": "right_-_button_background_color",
           "section": "Right Column",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "right_-_button_text_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#FFFFFF"
-            }
-          },
+          "values": { "default": { "value": "#FFFFFF" } },
           "order": 24,
           "label": "Right - Button Text Color",
           "name": "right_-_button_text_color",
           "section": "Right Column",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         }
       }
     },
-    "exportId": 6890
+    "exportId": 12113
   }
 ]

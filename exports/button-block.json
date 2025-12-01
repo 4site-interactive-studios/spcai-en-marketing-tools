@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891351000,
-    "modifiedOn": 1758656157000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764228417000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Button Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-button-block.png",
@@ -13,27 +13,14 @@
       "replacements": {
         "button_alignment": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "center"
-            }
-          },
+          "values": { "default": { "value": "center" } },
           "order": 0,
           "label": "Button Alignment",
           "name": "button_alignment",
           "options": [
-            {
-              "value": "center",
-              "label": "Center"
-            },
-            {
-              "value": "left",
-              "label": "Left"
-            },
-            {
-              "value": "right",
-              "label": "Right"
-            }
+            { "value": "center", "label": "Center" },
+            { "value": "left", "label": "Left" },
+            { "value": "right", "label": "Right" }
           ],
           "section": "Button"
         },
@@ -41,7 +28,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~e3140b4b}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 1,
@@ -51,11 +38,7 @@
         },
         "button_label": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Give Now"
-            }
-          },
+          "values": { "default": { "value": "Give Now" } },
           "order": 2,
           "label": "Button Label",
           "name": "button_label",
@@ -63,90 +46,40 @@
         },
         "button_background_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#E11F28"
-            }
-          },
+          "values": { "default": { "value": "#E11F28" } },
           "order": 3,
           "label": "Button Background Color",
           "name": "button_background_color",
           "section": "Button",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "button_text_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#FFFFFF"
-            }
-          },
+          "values": { "default": { "value": "#FFFFFF" } },
           "order": 4,
           "label": "Button Text Color",
           "name": "button_text_color",
           "section": "Button",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         }
       }
     },
-    "exportId": 6886
+    "exportId": 12105
   }
 ]

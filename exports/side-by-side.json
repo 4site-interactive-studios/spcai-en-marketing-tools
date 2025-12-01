@@ -1,71 +1,34 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891717000,
-    "modifiedOn": 1758658404000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764366841000,
+    "modifiedOn": 1764368881000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "2 Column - Side by Side - Image and Text",
     "type": "CUSTOM",
-    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-side-by-side-block.png",
+    "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-2-column-side-by-side.jpeg",
     "content": "<!-- START: 2 col image and text -->\n    <!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"2-col-image-text-block-outlook block-outlook\" role=\"presentation\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n    <div class=\"2-col-image-text-block block\" style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\">\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\">\n        <tbody>\n          <tr>\n            <td style=\"direction:ltr;font-size:0px;padding:10px 0px;text-align:center;\">\n              <!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td class=\"\" style=\"vertical-align:middle;width:{replacement~image_column_width}px;\" ><![endif]-->\n              <div class=\"mj-column-px-{replacement~image_column_width} mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"center\" style=\"font-size:0px;padding:10px;word-break:break-word;\">\n                        <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\" {replacement~image_full_width_on_mobile?}>\n                          <tbody>\n                            <tr>\n                              <td style=\"width:{replacement~image_width_(px)}px;\" {replacement~image_full_width_on_mobile?}>\n                                <a href=\"{replacement~image_link_url}\" target=\"_blank\">\n                                  <img alt=\"{replacement~image_alt_text}\" src=\"{replacement~image}\" style=\"border:0;display:block;outline:none;text-decoration:none;height:{replacement~image_height_(px)}px;width:100%;font-size:13px;\" width=\"{replacement~image_width_(px)}\" height=\"{replacement~image_height_(px)}\">\n                                </a>\n                              </td>\n                            </tr>\n                          </tbody>\n                        </table>\n                      </td>\n                    </tr>\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td><td class=\"\" style=\"vertical-align:middle;width:{replacement~column_width}px;\" ><![endif]-->\n              <div class=\"mj-column-px-{replacement~column_width} mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\">\n                <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:middle;\" width=\"100%\">\n                  <tbody>\n                    <tr>\n                      <td align=\"left\" class=\"wysiwyg\" style=\"font-size:0px;padding:0 10px;word-break:break-word;\">\n                        <div style=\"font-family:Tahoma, Verdana, Segoe, sans-serif;font-size:14px;line-height:1.25;text-align:left;color:inherit;\">{replacement~text}</div>\n                      </td>\n                    </tr>\n\t\t\t\t\t\t{replacement~show_button}\n                  </tbody>\n                </table>\n              </div>\n              <!--[if mso | IE]></td></tr></table><![endif]-->\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n    <!--[if mso | IE]></td></tr></table><![endif]-->\n<!-- END: 2 col image and text -->",
     "data": {
       "replacements": {
         "image_column_width": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "300"
-            }
-          },
+          "values": { "default": { "value": "300" } },
           "order": 0,
           "label": "Column Width",
           "name": "image_column_width",
           "options": [
-            {
-              "value": "50",
-              "label": "50px"
-            },
-            {
-              "value": "100",
-              "label": "100px"
-            },
-            {
-              "value": "150",
-              "label": "150px"
-            },
-            {
-              "value": "200",
-              "label": "200px"
-            },
-            {
-              "value": "250",
-              "label": "250px"
-            },
-            {
-              "value": "300",
-              "label": "300px"
-            },
-            {
-              "value": "350",
-              "label": "350px"
-            },
-            {
-              "value": "400",
-              "label": "400px"
-            },
-            {
-              "value": "450",
-              "label": "450px"
-            },
-            {
-              "value": "500",
-              "label": "500px"
-            },
-            {
-              "value": "550",
-              "label": "550px"
-            }
+            { "value": "50", "label": "50px" },
+            { "value": "100", "label": "100px" },
+            { "value": "150", "label": "150px" },
+            { "value": "200", "label": "200px" },
+            { "value": "250", "label": "250px" },
+            { "value": "300", "label": "300px" },
+            { "value": "350", "label": "350px" },
+            { "value": "400", "label": "400px" },
+            { "value": "450", "label": "450px" },
+            { "value": "500", "label": "500px" },
+            { "value": "550", "label": "550px" }
           ],
           "section": "Image column"
         },
@@ -73,7 +36,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/Underdog+-+Navajo+Nation+4.jpg"
             }
           },
           "order": 1,
@@ -83,11 +46,7 @@
         },
         "image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Alt text"
-            }
-          },
+          "values": { "default": { "value": "Alt text" } },
           "order": 2,
           "label": "Image Alt Text",
           "name": "image_alt_text",
@@ -95,11 +54,7 @@
         },
         "image_width_(px)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "280"
-            }
-          },
+          "values": { "default": { "value": "300" } },
           "order": 3,
           "label": "Image Width (px)",
           "name": "image_width_(px)",
@@ -107,11 +62,7 @@
         },
         "image_height_(px)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "150"
-            }
-          },
+          "values": { "default": { "value": "400" } },
           "order": 4,
           "label": "Image Height (px)",
           "name": "image_height_(px)",
@@ -120,30 +71,22 @@
         "image_full_width_on_mobile?": {
           "type": "Select",
           "values": {
-            "default": {
-              "value": "class=\"mj-full-width-mobile\""
-            }
+            "default": { "value": "class=\"mj-full-width-mobile\"" }
           },
           "order": 5,
           "label": "Image Full Width On Mobile?",
           "name": "image_full_width_on_mobile?",
           "section": "Image column",
           "options": [
-            {
-              "value": "class=\"mj-full-width-mobile\"",
-              "label": "Yes"
-            },
-            {
-              "value": "class=\"\"",
-              "label": "No"
-            }
+            { "value": "class=\"mj-full-width-mobile\"", "label": "Yes" },
+            { "value": "class=\"\"", "label": "No" }
           ]
         },
         "image_link_url": {
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~74fa09fe}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 6,
@@ -153,60 +96,23 @@
         },
         "column_width": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "300"
-            }
-          },
+          "values": { "default": { "value": "300" } },
           "order": 7,
           "label": "Column Width",
           "name": "column_width",
           "section": "Text Column",
           "options": [
-            {
-              "value": "50",
-              "label": "50px"
-            },
-            {
-              "value": "100",
-              "label": "100px"
-            },
-            {
-              "value": "150",
-              "label": "150px"
-            },
-            {
-              "value": "200",
-              "label": "200px"
-            },
-            {
-              "value": "250",
-              "label": "250px"
-            },
-            {
-              "value": "300",
-              "label": "300px"
-            },
-            {
-              "value": "350",
-              "label": "350px"
-            },
-            {
-              "value": "400",
-              "label": "400px"
-            },
-            {
-              "value": "450",
-              "label": "450px"
-            },
-            {
-              "value": "500",
-              "label": "500px"
-            },
-            {
-              "value": "550",
-              "label": "550px"
-            }
+            { "value": "50", "label": "50px" },
+            { "value": "100", "label": "100px" },
+            { "value": "150", "label": "150px" },
+            { "value": "200", "label": "200px" },
+            { "value": "250", "label": "250px" },
+            { "value": "300", "label": "300px" },
+            { "value": "350", "label": "350px" },
+            { "value": "400", "label": "400px" },
+            { "value": "450", "label": "450px" },
+            { "value": "500", "label": "500px" },
+            { "value": "550", "label": "550px" }
           ]
         },
         "text": {
@@ -223,11 +129,7 @@
         },
         "button_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Take Action"
-            }
-          },
+          "values": { "default": { "value": "Take Action" } },
           "order": 9,
           "label": "Button Text",
           "name": "button_text",
@@ -235,53 +137,24 @@
         },
         "button_color": {
           "type": "Select",
-          "values": {
-            "default": {
-              "value": "#E11F28"
-            }
-          },
+          "values": { "default": { "value": "#E11F28" } },
           "order": 10,
           "label": "Button Color",
           "name": "button_color",
           "section": "Text Column",
           "options": [
-            {
-              "value": "#163F58",
-              "label": "Navy"
-            },
-            {
-              "value": "#E11F28",
-              "label": "Logo Red"
-            },
-            {
-              "value": "#EE3124",
-              "label": "Alt Red"
-            },
-            {
-              "value": "#5C5D5F",
-              "label": "Dark Grey"
-            },
-            {
-              "value": "#000000",
-              "label": "Black"
-            },
-            {
-              "value": "#FFFFFF",
-              "label": "White"
-            },
-            {
-              "value": "transparent",
-              "label": "Transparent"
-            }
+            { "value": "#163F58", "label": "Navy" },
+            { "value": "#E11F28", "label": "Logo Red" },
+            { "value": "#EE3124", "label": "Alt Red" },
+            { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#000000", "label": "Black" },
+            { "value": "#FFFFFF", "label": "White" },
+            { "value": "transparent", "label": "Transparent" }
           ]
         },
         "button_width_(%)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "100"
-            }
-          },
+          "values": { "default": { "value": "100" } },
           "order": 11,
           "label": "Button Width (%)",
           "name": "button_width_(%)",
@@ -292,7 +165,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~7ed2b0ec}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Website}"
             }
           },
           "order": 12,
@@ -320,14 +193,11 @@
               "value": "<tr><td align=\"center\" class=\"button\" style=\"font-size:0px;padding:16px 10px 10px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;width:{replacement~button_width_(%)}%\\\"><tbody><tr><td align=\"center\" role=\"presentation\" style=\"border:2px solid {replacement~button_color};border-radius:0;cursor:auto;mso-padding-alt:10px 25px;};\" valign=\"middle\"><a href=\"{replacement~button_link}\" style=\"color: {replacement~button_color}; font-family: Tahoma, Verdana, Segoe, sans-serif; font-size: 16px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; padding: 10px 25px; mso-padding-alt: 0px; border-radius: 0; display: block;\" target=\"_blank\">{replacement~button_text}</a></td></tr></tbody></table></td></tr>",
               "label": "Secondary"
             },
-            {
-              "value": "<tr><td></td></tr>",
-              "label": "None"
-            }
+            { "value": "<tr><td></td></tr>", "label": "None" }
           ]
         }
       }
     },
-    "exportId": 9002
+    "exportId": 12124
   }
 ]

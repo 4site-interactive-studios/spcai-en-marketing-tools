@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891304000,
-    "modifiedOn": 1754392708000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344583000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Image Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg",
@@ -15,7 +15,7 @@
           "type": "ImageURL",
           "values": {
             "default": {
-              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-image-block.jpeg"
+              "value": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/holiday+gift+list.jpg"
             }
           },
           "order": 0,
@@ -25,11 +25,7 @@
         },
         "image_alt_text": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "Custom image alt text"
-            }
-          },
+          "values": { "default": { "value": "Custom image alt text" } },
           "order": 1,
           "label": "Image Alt Text",
           "name": "image_alt_text",
@@ -39,7 +35,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~353200f0}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Homepage}"
             }
           },
           "order": 2,
@@ -49,11 +45,7 @@
         },
         "image_width_(px)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "600"
-            }
-          },
+          "values": { "default": { "value": "600" } },
           "order": 3,
           "label": "Image Width (px)",
           "name": "image_width_(px)",
@@ -61,6 +53,6 @@
         }
       }
     },
-    "exportId": 6884
+    "exportId": 12108
   }
 ]

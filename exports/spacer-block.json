@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891491000,
-    "modifiedOn": 1754407229000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764344821000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Spacer Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-spacer-block.png",
@@ -13,11 +13,7 @@
       "replacements": {
         "spacer_height_(px)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "20"
-            }
-          },
+          "values": { "default": { "value": "20" } },
           "order": 0,
           "label": "Spacer Height (px)",
           "name": "spacer_height_(px)",
@@ -25,6 +21,6 @@
         }
       }
     },
-    "exportId": 6888
+    "exportId": 12109
   }
 ]

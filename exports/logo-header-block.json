@@ -1,10 +1,10 @@
 [
   {
-    "clientId": 10129,
-    "createdOn": 1753891269000,
-    "modifiedOn": 1754392708000,
-    "ownedBy": 6660,
-    "folderId": 2965,
+    "clientId": 2452,
+    "createdOn": 1764223321000,
+    "modifiedOn": 1764266737000,
+    "ownedBy": 27076,
+    "folderId": 4732,
     "name": "Logo Header Block",
     "type": "CUSTOM",
     "thumbnail": "https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2452/email-logo-block.png",
@@ -37,11 +37,7 @@
         },
         "image_width_(px)": {
           "type": "Text",
-          "values": {
-            "default": {
-              "value": "250"
-            }
-          },
+          "values": { "default": { "value": "250" } },
           "order": 2,
           "label": "Image Width (px)",
           "name": "image_width_(px)",
@@ -51,7 +47,7 @@
           "type": "Link",
           "values": {
             "default": {
-              "value": "{external_url~https://www.spcai.org/~fab5f598}"
+              "value": "{external_url~https://www.spcai.org/~SPCAI Homepage}"
             }
           },
           "order": 3,
@@ -61,6 +57,6 @@
         }
       }
     },
-    "exportId": 6883
+    "exportId": 12111
   }
 ]
