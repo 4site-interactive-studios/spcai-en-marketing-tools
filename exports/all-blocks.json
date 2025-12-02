@@ -1350,7 +1350,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "#163F58"
+              "value": "#E11F28"
             }
           },
           "order": 12,
@@ -1572,7 +1572,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "#163F58"
+              "value": "#E11F28"
             }
           },
           "order": 23,
@@ -1952,7 +1952,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "#163F58"
+              "value": "#E11F28"
             }
           },
           "order": 10,
