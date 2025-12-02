@@ -15,7 +15,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>"
+              "value": "<h1 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h1>"
             }
           },
           "order": 0,
@@ -24,23 +24,23 @@
           "section": "Headings Block",
           "options": [
             {
-              "value": "<h1 style='color:{replacement~text_color};'>{replacement~heading_text}</h1>",
+              "value": "<h1 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h1>",
               "label": "H1"
             },
             {
-              "value": "<h2 style='color:{replacement~text_color};'>{replacement~heading_text}</h2>",
+              "value": "<h2 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h2>",
               "label": "H2"
             },
             {
-              "value": "<h3 style='color:{replacement~text_color};'>{replacement~heading_text}</h3>",
+              "value": "<h3 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h3>",
               "label": "H3"
             },
             {
-              "value": "<h4 style='color:{replacement~text_color};'>{replacement~heading_text}</h4>",
+              "value": "<h4 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h4>",
               "label": "H4"
             },
             {
-              "value": "<h5 style='color:{replacement~text_color};'>{replacement~heading_text}</h5>",
+              "value": "<h5 style='color:{replacement~text_color};margin:0;'>{replacement~heading_text}</h5>",
               "label": "H5"
             }
           ]
