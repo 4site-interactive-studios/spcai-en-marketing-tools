@@ -46,13 +46,13 @@
       dark) { .light-only { display: none !important; } .dark-only { display:
       block !important; } body, .email-body { color: #eeeeee !important;
       background-color: #171819 !important; } a { color: #9ca4a5 !important; }
-      h1,h2,h3,h4,h5,h6,.pre-footer-text span { color: #b0b4b5 !important; }
-      .footer-block p { color: #eeeeee !important; } .block, .block > table,
-      .spacer-block td { background-color: #1f2021 !important; } .button td,
-      .button a { background-color: #eaebec !important; border-color: #eaebec
-      !important; color: #121314 !important; } .social-link table {
-      background-color: #0e0f0f !important; } .divider > p { border-color:
-      #eeeeee!important; } }
+      .wysiwyg h1,.wysiwyg h2,.wysiwyg h3,.wysiwyg h4,.wysiwyg h5,.wysiwyg
+      h6,.pre-footer-text span { color: #b0b4b5 !important; } .footer-block p {
+      color: #eeeeee !important; } .block, .block > table, .spacer-block td {
+      background-color: #1f2021 !important; } .button td, .button a {
+      background-color: #eaebec !important; border-color: #eaebec !important;
+      color: #121314 !important; } .social-link table { background-color:
+      #0e0f0f !important; } .divider > p { border-color: #eeeeee!important; } }
     </mj-style>
     <mj-style>
       /* sizing classes for adjustable column widths 50-550px */ @media only
@@ -202,10 +202,14 @@
     <!-- END: Image  -->
 
     <!-- START: Headings Block -->
-    <mj-section css-class="headings-block block" background-color="#E11F28" padding="20px">
+    <mj-section
+      css-class="headings-block block"
+      background-color="#E11F28"
+      padding="20px"
+    >
       <mj-column>
         <mj-text padding="0" align="center">
-          <h1 style="color:#FFFFFF">Heading Text</h1>
+          <h1 style="color: #ffffff">Heading Text</h1>
         </mj-text>
       </mj-column>
     </mj-section>
@@ -558,7 +562,9 @@
             <a href="https://www.spcai.org/privacy-policy"
               ><strong>Privacy Policy</strong></a
             ><strong> | </strong>
-            <a href="{view_in_browser_url}" target="_blank"><strong>View in browser</strong></a>
+            <a href="{view_in_browser_url}" target="_blank"
+              ><strong>View in browser</strong></a
+            >
           </p>
           <p style="font-size: 11px; color: #163f58">
             Copyright © 2025 SPCA International, All rights reserved.
@@ -609,7 +615,7 @@
             background-color="#f1f1f1"
             alt="YouTube Logo"
           />
-        </mj-social>        
+        </mj-social>
       </mj-column>
     </mj-section>
     <!-- END: Footer -->
