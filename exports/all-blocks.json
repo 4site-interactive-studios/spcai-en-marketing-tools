@@ -654,7 +654,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "#E11F28"
+              "value": "#E11F28 !important"
             }
           },
           "order": 2,
@@ -663,35 +663,35 @@
           "section": "Headings Block",
           "options": [
             {
-              "value": "#163F58",
+              "value": "#163F58 !important",
               "label": "Navy"
             },
             {
-              "value": "#E11F28",
+              "value": "#E11F28 !important",
               "label": "Logo Red"
             },
             {
-              "value": "#EE3124",
+              "value": "#EE3124 !important",
               "label": "Alt Red"
             },
             {
-              "value": "#5C5D5F",
+              "value": "#5C5D5F !important",
               "label": "Dark Grey"
             },
             {
-              "value": "#EEEEEE",
+              "value": "#EEEEEE !important",
               "label": "Light Grey"
             },
             {
-              "value": "#000000",
+              "value": "#000000 !important",
               "label": "Black"
             },
             {
-              "value": "#FFFFFF",
+              "value": "#FFFFFF !important",
               "label": "White"
             },
             {
-              "value": "transparent",
+              "value": "transparent !important",
               "label": "Transparent"
             }
           ]
@@ -700,7 +700,7 @@
           "type": "Select",
           "values": {
             "default": {
-              "value": "#FFFFFF"
+              "value": "#FFFFFF !important"
             }
           },
           "order": 3,
@@ -709,35 +709,35 @@
           "section": "Headings Block",
           "options": [
             {
-              "value": "#163F58",
+              "value": "#163F58 !important",
               "label": "Navy"
             },
             {
-              "value": "#E11F28",
+              "value": "#E11F28 !important",
               "label": "Logo Red"
             },
             {
-              "value": "#EE3124",
+              "value": "#EE3124 !important",
               "label": "Alt Red"
             },
             {
-              "value": "#5C5D5F",
+              "value": "#5C5D5F !important",
               "label": "Dark Grey"
             },
             {
-              "value": "#EEEEEE",
+              "value": "#EEEEEE !important",
               "label": "Light Grey"
             },
             {
-              "value": "#000000",
+              "value": "#000000 !important",
               "label": "Black"
             },
             {
-              "value": "#FFFFFF",
+              "value": "#FFFFFF !important",
               "label": "White"
             },
             {
-              "value": "transparent",
+              "value": "transparent !important",
               "label": "Transparent"
             }
           ]

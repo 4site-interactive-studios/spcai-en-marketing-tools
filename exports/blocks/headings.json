@@ -55,38 +55,38 @@
         },
         "background_color": {
           "type": "Select",
-          "values": { "default": { "value": "#E11F28" } },
+          "values": { "default": { "value": "#E11F28 !important" } },
           "order": 2,
           "label": "Background Color",
           "name": "background_color",
           "section": "Headings Block",
           "options": [
-            { "value": "#163F58", "label": "Navy" },
-            { "value": "#E11F28", "label": "Logo Red" },
-            { "value": "#EE3124", "label": "Alt Red" },
-            { "value": "#5C5D5F", "label": "Dark Grey" },
-            { "value": "#EEEEEE", "label": "Light Grey" },
-            { "value": "#000000", "label": "Black" },
-            { "value": "#FFFFFF", "label": "White" },
-            { "value": "transparent", "label": "Transparent" }
+            { "value": "#163F58 !important", "label": "Navy" },
+            { "value": "#E11F28 !important", "label": "Logo Red" },
+            { "value": "#EE3124 !important", "label": "Alt Red" },
+            { "value": "#5C5D5F !important", "label": "Dark Grey" },
+            { "value": "#EEEEEE !important", "label": "Light Grey" },
+            { "value": "#000000 !important", "label": "Black" },
+            { "value": "#FFFFFF !important", "label": "White" },
+            { "value": "transparent !important", "label": "Transparent" }
           ]
         },
         "text_color": {
           "type": "Select",
-          "values": { "default": { "value": "#FFFFFF" } },
+          "values": { "default": { "value": "#FFFFFF !important" } },
           "order": 3,
           "label": "Text Color",
           "name": "text_color",
           "section": "Headings Block",
           "options": [
-            { "value": "#163F58", "label": "Navy" },
-            { "value": "#E11F28", "label": "Logo Red" },
-            { "value": "#EE3124", "label": "Alt Red" },
-            { "value": "#5C5D5F", "label": "Dark Grey" },
-            { "value": "#EEEEEE", "label": "Light Grey" },
-            { "value": "#000000", "label": "Black" },
-            { "value": "#FFFFFF", "label": "White" },
-            { "value": "transparent", "label": "Transparent" }
+            { "value": "#163F58 !important", "label": "Navy" },
+            { "value": "#E11F28 !important", "label": "Logo Red" },
+            { "value": "#EE3124 !important", "label": "Alt Red" },
+            { "value": "#5C5D5F !important", "label": "Dark Grey" },
+            { "value": "#EEEEEE !important", "label": "Light Grey" },
+            { "value": "#000000 !important", "label": "Black" },
+            { "value": "#FFFFFF !important", "label": "White" },
+            { "value": "transparent !important", "label": "Transparent" }
           ]
         },
         "padding": {
