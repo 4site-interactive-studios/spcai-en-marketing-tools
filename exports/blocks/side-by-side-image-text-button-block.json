@@ -23,6 +23,7 @@
             { "value": "#E11F28", "label": "Logo Red" },
             { "value": "#EE3124", "label": "Alt Red" },
             { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#EEEEEE", "label": "Light Grey" },
             { "value": "#000000", "label": "Black" },
             { "value": "#FFFFFF", "label": "White" },
             { "value": "transparent", "label": "Transparent" }
@@ -190,6 +191,7 @@
             { "value": "#E11F28", "label": "Logo Red" },
             { "value": "#EE3124", "label": "Alt Red" },
             { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#EEEEEE", "label": "Light Grey" },
             { "value": "#000000", "label": "Black" },
             { "value": "#FFFFFF", "label": "White" },
             { "value": "transparent", "label": "Transparent" }
@@ -207,6 +209,7 @@
             { "value": "#E11F28", "label": "Logo Red" },
             { "value": "#EE3124", "label": "Alt Red" },
             { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#EEEEEE", "label": "Light Grey" },
             { "value": "#000000", "label": "Black" },
             { "value": "#FFFFFF", "label": "White" },
             { "value": "transparent", "label": "Transparent" }
@@ -345,6 +348,7 @@
             { "value": "#E11F28", "label": "Logo Red" },
             { "value": "#EE3124", "label": "Alt Red" },
             { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#EEEEEE", "label": "Light Grey" },
             { "value": "#000000", "label": "Black" },
             { "value": "#FFFFFF", "label": "White" },
             { "value": "transparent", "label": "Transparent" }
@@ -362,6 +366,7 @@
             { "value": "#E11F28", "label": "Logo Red" },
             { "value": "#EE3124", "label": "Alt Red" },
             { "value": "#5C5D5F", "label": "Dark Grey" },
+            { "value": "#EEEEEE", "label": "Light Grey" },
             { "value": "#000000", "label": "Black" },
             { "value": "#FFFFFF", "label": "White" },
             { "value": "transparent", "label": "Transparent" }

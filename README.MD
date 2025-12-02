@@ -70,6 +70,7 @@ The standard SPCAI color palette used in these templates:
 -   `#E11F28` - **Logo Red**
 -   `#EE3124` - **Alt Red**
 -   `#5C5D5F` - **Dark Grey**
+-   `#EEEEEE` - **Light Grey**
 -   `#000000` - **Black**
 -   `#FFFFFF` - **White**
 -   `transparent` - **Transparent**
